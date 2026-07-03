@@ -1,0 +1,39 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-07-13-amigas-e-companheiras",
+    "data": "2026-07-13",
+    "titulo": "Amigas e Companheiras"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "culto-kids-2026-07-13-amigas-e-companheiras.pptx"
+  },
+  "publicacao_drive": {
+    "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+    "arquivo_id": "1Y9XkSIO_84eKLTo1va8vxQq55yLQ8VAv",
+    "url": "https://docs.google.com/presentation/d/1Y9XkSIO_84eKLTo1va8vxQq55yLQ8VAv/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true",
+    "formato": "pptx",
+    "publicado_em": "2026-07-02T22:39:32.668Z",
+    "versao_git": ""
+  },
+  "artefatos_adicionais": [
+    {
+      "tipo": "atividade",
+      "titulo": "Atividade - Circuito em Duplas",
+      "arquivo_local": "../../output/pdf/atividade-circuito-em-duplas-2026-07-13.pdf",
+      "drive": {
+        "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+        "arquivo_id": "1JWcjw2Y7zqMUe9u3JdYD_eKHbIqjwohU",
+        "url": "https://drive.google.com/file/d/1JWcjw2Y7zqMUe9u3JdYD_eKHbIqjwohU/view?usp=drivesdk",
+        "formato": "pdf",
+        "publicado_em": "2026-07-02T22:39:50.907Z",
+        "versao_git": ""
+      }
+    }
+  ],
+  "estado": "publicado",
+  "observacoes": "PPTX e PDF da atividade publicados na pasta Prontas para apresentar em 02/07/2026. A versao_git deve ser preenchida apos commit das fontes desta aula."
+}

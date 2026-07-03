@@ -45,14 +45,35 @@ Amigo de verdade caminha junto.
 
 ## Atividade
 
-Circuito em duplas: montar um circuito motor simples para as crianças realizarem em dupla. Uma criança ajuda a outra a completar as etapas com cuidado e respeito.
+Circuito em duplas: montar um circuito motor simples para as crianças realizarem em dupla. Uma criança ajuda a outra a completar as etapas com cuidado e respeito. O objetivo não é competir, mas praticar companhia, paciência e encorajamento.
 
-Sugestões de etapas:
+Materiais simples:
+
+- 4 a 6 cones, cadeiras ou garrafas vazias para marcar o caminho;
+- 1 bolinha, almofada pequena ou objeto leve;
+- fita crepe, barbante ou papel no chão para marcar início e chegada, se houver.
+
+Etapas sugeridas:
 
 - caminhar lado a lado sem soltar as mãos;
 - levar uma bolinha juntos até um alvo;
 - passar por cones enquanto uma criança incentiva a outra;
 - terminar dizendo uma frase de encorajamento para a dupla.
+
+Frases de encorajamento:
+
+- "Você consegue."
+- "Estou com você."
+- "Vamos juntos."
+- "Deus cuida de você."
+
+Conversa final:
+
+- "Foi mais fácil fazer sozinho ou com ajuda?"
+- "O que sua dupla fez que ajudou você?"
+- "Como Rute ajudou Noemi?"
+
+Roteiro detalhado da atividade: `atividade-circuito-em-duplas.md`.
 
 ## Estrutura da apresentação
 
@@ -101,7 +122,7 @@ Sugestões de etapas:
 
 10. Atividade: circuito em duplas
     - Ideia: completar o circuito ajudando o amigo.
-    - Visual: cones, pegadas, corações e crianças em dupla.
+    - Visual: cones e caminho simples.
 
 11. Revisão da caminhada
     - Perguntas:
