@@ -15,9 +15,9 @@
     "arquivo_id": "1x-_Qrzcku3dKhjX2YiY9On6KpbyYGsiK",
     "url": "https://docs.google.com/presentation/d/1x-_Qrzcku3dKhjX2YiY9On6KpbyYGsiK/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true",
     "formato": "pptx",
-    "publicado_em": "2026-07-01T14:36:40.083Z",
-    "versao_git": "c59c0a8"
+    "publicado_em": "2026-07-03T12:41:05.726Z",
+    "versao_git": "ef146f4"
   },
   "estado": "publicado",
-  "observacoes": "PPTX criado a partir do roteiro e do gerador oficiais em 01/07/2026, com QA visual dos 12 slides e teste de overflow aprovado. Versão publicada originada no commit c59c0a8."
+  "observacoes": "PPTX revisado a partir do roteiro e do gerador oficiais em 03/07/2026, com capa limpa, sem Bíblia no primeiro slide, sem formas ambíguas e com teste de overflow aprovado. Versão publicada originada no commit ef146f4."
 }
