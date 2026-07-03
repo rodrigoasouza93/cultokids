@@ -24,7 +24,7 @@ Apresentação: `culto-kids-2026-07-06-amigos-leais.pptx`
 
 - `assets/personagens/vovo-docura.png`.
 - `assets/personagens/vovo-docura-slide.png`.
-- Elementos editáveis gerados no próprio PPTX: corações, escudo, Bíblia, envelope, mãos em oração, etiquetas e painéis.
+- Elementos editáveis gerados no próprio PPTX: corações, envelope, etiquetas e painéis.
 
 ## Pontos de participação
 
@@ -40,10 +40,11 @@ Apresentação: `culto-kids-2026-07-06-amigos-leais.pptx`
 - Folha de contato revisada visualmente.
 - Teste de overflow: aprovado com `slides_test.py`.
 - Nenhum conteúdo saiu do canvas.
-- Ajuste realizado: círculos decorativos foram reposicionados para dentro do canvas e um rótulo de baixo contraste foi corrigido para branco.
+- Ajustes realizados: capa simplificada, Bíblia removida do primeiro slide, escudos/formas ambíguas removidos e desenhos abstratos substituídos por corações simples.
+- Recomendações preservadas: sem formas parecidas com caixão, sem pegadas/patas abstratas e sem excesso de elementos competindo com o texto.
 
 ## Estado de publicação
 
-- Google Drive: não publicado nesta etapa.
-- `publicacao.json`: não criado porque não houve publicação no Drive.
+- Google Drive: versão anterior já publicada; esta revisão local ainda não foi republicada.
+- `publicacao.json`: mantido com o vínculo da versão publicada anteriormente.
 - Edição mobile pendente: não há.

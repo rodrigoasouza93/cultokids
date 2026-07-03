@@ -206,53 +206,16 @@ function addHeart(slide, position, fill = C.coral) {
 }
 
 function addEnvelope(slide, left, top, width, height, fill = C.cream) {
-  addShape(slide, "rect", { left, top, width, height }, fill, {
+  addShape(slide, "roundRect", { left, top, width, height }, fill, {
     borderRadius: 18,
     shadow: "shadow-md",
     line: { style: "solid", fill: C.white, width: 4 },
   });
-  addShape(
-    slide,
-    "chevron",
-    { left: left + 16, top: top + 12, width: width - 32, height: height - 24, rotation: 90 },
-    C.yellow,
-    { line: { style: "solid", fill: C.yellow, width: 1 } },
-  );
-}
-
-function addShield(slide, left, top, width, height, fill = C.yellow) {
-  addShape(slide, "homePlate", { left, top, width, height, rotation: 180 }, fill, {
-    shadow: "shadow-md",
-    line: { style: "solid", fill: C.white, width: 4 },
-  });
-}
-
-function addBible(slide, left, top, width, height) {
-  addShape(slide, "roundRect", { left: left + 12, top: top + 12, width, height }, C.cream, {
-    borderRadius: 18,
-    shadow: "shadow-md",
-    line: { style: "solid", fill: C.white, width: 3 },
-  });
-  addShape(slide, "roundRect", { left, top, width, height }, C.navy, {
-    borderRadius: 18,
-    shadow: "shadow-md",
-    line: { style: "solid", fill: C.white, width: 4 },
-  });
-  addShape(slide, "rect", { left: left + width * 0.42, top: top + 20, width: 12, height: 52 }, C.yellow);
-  addShape(slide, "rect", { left: left + width * 0.34, top: top + 40, width: 54, height: 12 }, C.yellow);
-  addText(slide, "BÍBLIA", { left: left + 22, top: top + height * 0.58, width: width - 44, height: 42 }, 26, {
+  addShape(slide, "rect", { left: left + 18, top: top + 26, width: width - 36, height: 8 }, C.yellow);
+  addText(slide, "cartinha", { left: left + 18, top: top + 46, width: width - 36, height: 42 }, 28, {
     align: "center",
+    color: C.navy,
   });
-}
-
-function addPrayerHands(slide, left, top) {
-  addShape(slide, "arc", { left, top, width: 126, height: 150, rotation: 8 }, C.cream, {
-    line: { style: "solid", fill: C.white, width: 5 },
-  });
-  addShape(slide, "arc", { left: left + 74, top, width: 126, height: 150, rotation: -8 }, C.cream, {
-    line: { style: "solid", fill: C.white, width: 5 },
-  });
-  addShape(slide, "ellipse", { left: left + 80, top: top + 132, width: 38, height: 38 }, C.yellow);
 }
 
 function addQuestion(slide, number, question, top, fill) {
@@ -278,8 +241,6 @@ async function cover(presentation) {
   });
   addText(slide, "Base: Davi e Jônatas", { left: 80, top: 512, width: 460, height: 44 }, 30);
   addHeart(slide, { left: 850, top: 98, width: 170, height: 160 });
-  addShield(slide, 990, 182, 140, 178, C.yellow);
-  addBible(slide, 714, 458, 190, 116);
   await addVovo(slide, { left: 930, top: 342, width: 220, height: 292 });
   addFooter(slide, 1);
   addNotes(slide, "Abra apresentando o tema do mês e perguntando o que uma amizade leal faz.");
@@ -345,7 +306,6 @@ function davidJonathan(presentation) {
   addChip(slide, "alegria", 354, 488, 190, C.yellow);
   addChip(slide, "confiança", 580, 488, 230, C.coral);
   addHeart(slide, { left: 894, top: 174, width: 220, height: 205 }, C.pink);
-  addShield(slide, 910, 406, 178, 190, C.yellow);
   addFooter(slide, 4);
   addNotes(slide, "Conte a história com simplicidade: Davi e Jônatas aprenderam a confiar um no outro.");
 }
@@ -395,10 +355,7 @@ function loyalProtects(presentation) {
   addText(slide, "Pergunta: como posso proteger um amigo sem brigar?", { left: 188, top: 526, width: 682, height: 48 }, 30, {
     align: "center",
   });
-  addShield(slide, 892, 184, 212, 246, C.yellow);
-  addText(slide, "cuidado", { left: 872, top: 446, width: 250, height: 58 }, 36, {
-    align: "center",
-  });
+  addHeart(slide, { left: 924, top: 218, width: 180, height: 166 }, C.pink);
   addFooter(slide, 6);
   addNotes(slide, "Direcione as respostas para atitudes seguras: chamar um adulto, não zombar, defender com respeito.");
 }
@@ -475,7 +432,7 @@ function activity(presentation) {
   addBackground(slide);
   addTitle(slide, "Atividade: amigo secreto de oração");
   addEnvelope(slide, 126, 190, 230, 150);
-  addPrayerHands(slide, 910, 186);
+  addHeart(slide, { left: 936, top: 198, width: 160, height: 148 }, C.pink);
   addPanel(slide, { left: 406, top: 180, width: 468, height: 222 }, C.navy);
   addText(
     slide,
@@ -559,7 +516,8 @@ async function writeTextFiles() {
       "Paleta: fundo #0078D7; apoio #005FAF/#034C8C; acentos #27C468, #FFD23B, #FF6B6B, #E95C74, #B89CFF.",
       "Tipografia: Arial, minimo 32px em texto visivel; fonte curta com 32px.",
       "Slides: capa, tema mensal, versiculo, Davi e Jonatas, sem inveja, protege, faz o bem, Jesus amigo, aplicacao, atividade, revisao, desafio.",
-      "Objetos: textos, shapes, chips, Biblia, coracoes, escudo, envelope, maos em oracao e imagem da Vovo Docura.",
+      "Objetos: textos, shapes, chips, coracoes, envelope, etiquetas, paineis e imagem da Vovo Docura.",
+      "Revisão visual: capa limpa, sem Bíblia no primeiro slide, sem escudos/formas ambíguas e sem desenhos abstratos que possam confundir.",
       "",
     ].join("\n"),
   );
@@ -609,16 +567,17 @@ async function main() {
   await fs.writeFile(
     path.join(QA, "visual-qa.txt"),
     [
-      "# Visual QA",
+      "# QA visual",
       "",
-      "- PPTX exists and is non-empty: pending command verification.",
-      "- Expected slide count: 12.",
-      "- Every final slide rendered: yes, see preview/slide-01.png through slide-12.png.",
-      "- Contact sheet or montage generated: deck-montage.webp.",
-      "- Intended fonts: Arial with minimum visible text >= 32px.",
-      "- Source citation visible on slide 12.",
-      "- Source notes reviewed: source-notes.txt.",
-      "- Known caveat: final human visual review should inspect preview PNGs before Drive publication.",
+      "- PPTX existe e não está vazio: pendente de verificação por comando.",
+      "- Quantidade esperada de slides: 12.",
+      "- Todos os slides finais renderizados: sim, ver preview/slide-01.png até slide-12.png.",
+      "- Folha de contato ou montagem gerada: deck-montage.webp.",
+      "- Fonte prevista: Arial com texto visível mínimo >= 32 px.",
+      "- Citação de fontes visível no slide 12.",
+      "- Notas de fontes revisadas: source-notes.txt.",
+      "- Recomendações preservadas: capa limpa, sem Bíblia no primeiro slide, sem escudos/formas parecidas com caixão e sem patas/pegadas abstratas.",
+      "- Observação: a revisão visual humana final deve inspecionar os PNGs de prévia antes da publicação no Drive.",
       "",
     ].join("\n"),
   );
