@@ -9,10 +9,14 @@ Para os proximos testes, o fundo padrao dos slides deve ser azul estilo tela do 
 ## Estrutura
 
 - `docs/`: especificacoes, guias editoriais e analises de modelos.
-- `regras/`: regras objetivas para criacao e revisao de slides.
+- `.agents/rules/`: políticas canônicas que orientam os agentes por assunto.
+- `.agents/skills/`: fluxos reutilizáveis para criar, revisar e publicar apresentações.
+- `regras/`: ponte de compatibilidade para referências antigas.
 - `templates/`: modelos de briefing, QA e roteiros para novas apresentacoes.
 - `assets/`: imagens aprovadas para uso nas aulas.
 - `referencias/`: apresentacoes e materiais usados como exemplo visual ou pedagogico.
+
+Consulte `docs/arquitetura-de-agentes.md` para entender como `AGENTS.md`, rules, skills, documentação e templates se relacionam.
 
 ## Referencias iniciais
 

@@ -1,6 +1,6 @@
 # Fluxo de Desenvolvimento de Apresentacoes
 
-Este fluxo padroniza como criar, revisar e entregar apresentacoes do Culto Kids. Ele complementa `docs/especificacoes-apresentacoes.md` e `regras/regras-de-slides.md`.
+Este fluxo padroniza como criar, revisar e entregar apresentações do Culto Kids. Ele complementa `docs/especificacoes-apresentacoes.md` e `.agents/rules/slides.md`.
 
 ## Objetivo do fluxo
 

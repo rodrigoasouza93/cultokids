@@ -1,0 +1,71 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+required_files=(
+  "AGENTS.md"
+  ".agents/rules/project.md"
+  ".agents/rules/content-and-safety.md"
+  ".agents/rules/slides.md"
+  ".agents/rules/publication.md"
+  "docs/arquitetura-de-agentes.md"
+)
+
+project_skills=(
+  "criar-apresentacao-culto-kids"
+  "revisar-apresentacao-culto-kids"
+  "publicar-apresentacao-culto-kids"
+)
+
+external_skills=(
+  "find-skills"
+  "presentation-design"
+  "baoyu-slide-deck"
+  "canvas-design"
+)
+
+for file in "${required_files[@]}"; do
+  if [[ ! -f "$ROOT_DIR/$file" ]]; then
+    echo "Arquivo obrigatório ausente: $file" >&2
+    exit 1
+  fi
+done
+
+for skill in "${project_skills[@]}"; do
+  skill_dir="$ROOT_DIR/.agents/skills/$skill"
+  skill_file="$skill_dir/SKILL.md"
+  metadata_file="$skill_dir/agents/openai.yaml"
+
+  if [[ ! -f "$skill_file" || ! -f "$metadata_file" ]]; then
+    echo "Skill incompleta: $skill" >&2
+    exit 1
+  fi
+
+  if ! grep -q "^name: $skill$" "$skill_file"; then
+    echo "Nome inconsistente em: $skill_file" >&2
+    exit 1
+  fi
+
+  if grep -qE '\[?TODO[:\]]' "$skill_file"; then
+    echo "TODO pendente em: $skill_file" >&2
+    exit 1
+  fi
+done
+
+for skill in "${external_skills[@]}"; do
+  skill_file="$ROOT_DIR/.agents/skills/$skill/SKILL.md"
+
+  if [[ ! -f "$skill_file" ]]; then
+    echo "Skill externa ausente: $skill" >&2
+    exit 1
+  fi
+
+  if ! grep -q "^name: $skill$" "$skill_file"; then
+    echo "Nome inconsistente em: $skill_file" >&2
+    exit 1
+  fi
+done
+
+echo "Estrutura de agentes válida."

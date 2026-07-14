@@ -1,0 +1,4 @@
+interface:
+  display_name: "Criar apresentação Culto Kids"
+  short_description: "Cria aulas bíblicas infantis em PPTX editável"
+  default_prompt: "Use $criar-apresentacao-culto-kids para criar uma nova apresentação bíblica infantil completa."

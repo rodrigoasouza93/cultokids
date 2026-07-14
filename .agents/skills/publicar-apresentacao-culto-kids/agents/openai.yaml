@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publicar apresentação Culto Kids"
+  short_description: "Publica no Drive e mantém o manifesto íntegro"
+  default_prompt: "Use $publicar-apresentacao-culto-kids para publicar esta apresentação no Drive com rastreabilidade."

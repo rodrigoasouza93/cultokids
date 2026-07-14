@@ -1,65 +1,43 @@
-@/Users/rodrigosouza/.codex/RTK.md
+# Agentes do projeto — Culto Kids
 
-# Instrucoes Para Agentes - Culto Kids
+Este arquivo é a porta de entrada para agentes de IA. As políticas detalhadas ficam em `.agents/rules/` e os procedimentos reutilizáveis em `.agents/skills/`.
 
-Este projeto organiza a criacao de apresentacoes infantis para aulas biblicas do Culto Kids.
+## Ordem de trabalho
 
-## Antes de criar ou editar apresentacoes
+1. Respeitar primeiro as instruções de sistema, do usuário e do ambiente.
+2. Ler `.agents/rules/project.md` em qualquer tarefa neste repositório.
+3. Carregar somente as regras e skills relacionadas à tarefa atual.
+4. Preservar alterações existentes que não pertençam à tarefa.
+5. Validar o resultado antes de considerá-lo concluído.
 
-1. Leia `docs/especificacoes-apresentacoes.md`.
-2. Leia `docs/fluxo-desenvolvimento-apresentacoes.md`.
-3. Leia `regras/regras-de-slides.md`.
-4. Leia `docs/operacao-remota-e-drive.md` quando a apresentacao puder ser publicada, compartilhada ou editada pelo celular.
-5. Use os arquivos em `referencias/` apenas como modelo e referencia; nao altere os originais.
-6. Use os assets aprovados em `assets/`, especialmente `assets/personagens/vovo-docura.png` quando a aula pedir a personagem.
+## Roteamento de regras
 
-## Regras obrigatorias
+| Tarefa | Leitura obrigatória |
+| --- | --- |
+| Qualquer alteração no repositório | `.agents/rules/project.md` |
+| Criar, editar ou revisar conteúdo infantil | `.agents/rules/content-and-safety.md` |
+| Criar, editar ou revisar slides | `.agents/rules/slides.md`, `docs/especificacoes-apresentacoes.md` e `docs/fluxo-desenvolvimento-apresentacoes.md` |
+| Publicar, compartilhar ou reconciliar edição mobile | `.agents/rules/publication.md` e `docs/operacao-remota-e-drive.md` |
 
-- Publico: criancas de 4 a 13 anos.
-- Ambiente: apresentacao projetada em tela, possivelmente vista de longe.
-- Formato padrao: widescreen 16:9.
-- Fundo padrao para novos testes: azul estilo tela do Windows (`#0078D7`).
-- Fonte minima: 24 pt em todo texto visivel.
-- Cor do texto principal: branco.
-- Destaques principais: branco em negrito.
-- Evite blocos longos; cada slide deve ter uma ideia central.
-- Use linguagem simples, respeitosa e biblicamente fiel.
-- Todo texto final em português do Brasil (`pt-BR`) deve seguir a ortografia oficial, incluindo acentuação correta, cedilha e grafia completa em textos visíveis, PDFs, slides, roteiros, templates e metadados.
-- Nao use imagens assustadoras, violentas, confusas ou com excesso de detalhes.
-- Versiculos devem indicar livro, capitulo e versiculo.
-- Use cores e imagens em todos ou quase todos os slides para manter a apresentacao atrativa para criancas.
-- Cores devem aparecer em fundos, formas, molduras, etiquetas e detalhes; nao use cor clara em texto essencial.
-- `roteiro.md` e `gerar-pptx.js` sao a fonte oficial. O PPTX e o Google Slides sao artefatos publicados e nao devem ser a unica origem de uma mudanca.
-- Toda apresentacao publicada no Drive deve ter `publicacao.json` na sua pasta, com o ID, a URL, o formato e o estado da publicacao.
-- Se um Google Slides tiver sido editado pelo celular, marque `edicao-mobile-pendente` no manifesto e reconcilie a mudanca no roteiro e no gerador antes de publicar outra versao.
+Use `referencias/` somente para consulta. Nunca altere os originais. Use os assets aprovados em `assets/`, especialmente `assets/personagens/vovo-docura.png` quando a aula pedir a personagem.
 
-## Estilo visual recomendado
+## Skills locais
 
-- Visual infantil, alegre e limpo.
-- Fundo azul padrao com alto contraste; use sombra discreta, faixa azul mais escura ou ajuste de composicao quando o texto branco perder legibilidade.
-- Paleta inspirada nos modelos: amarelo quente, azul, azul claro, rosa, coral, verde, lilas suave e branco.
-- Imagens grandes e relevantes para ajudar a memoria da crianca.
-- Elementos decorativos podem existir, mas nao devem competir com o texto.
+- `.agents/skills/criar-apresentacao-culto-kids/`: criar ou alterar roteiro, assets, gerador e PPTX.
+- `.agents/skills/revisar-apresentacao-culto-kids/`: executar QA visual, pedagógico, textual e bíblico.
+- `.agents/skills/publicar-apresentacao-culto-kids/`: publicar no Drive, manter `publicacao.json` e reconciliar edições mobile.
+- `.agents/skills/presentation-design/`: planejar hierarquia, composição, narrativa e carga cognitiva antes de gerar os slides.
+- `.agents/skills/baoyu-slide-deck/`: explorar direção visual, estilos e prompts; não usar seus slides rasterizados como PPTX final editável.
+- `.agents/skills/canvas-design/`: criar conceitos de direção de arte e assets estáticos; não substituir o gerador oficial da apresentação.
 
-## Fluxo recomendado para novas apresentacoes
+Quando uma tarefa corresponder a uma skill, leia o `SKILL.md` completo antes de agir. Combine skills quando o pedido cobrir mais de uma etapa do ciclo de vida.
 
-1. Preencher `templates/briefing-nova-apresentacao.md`.
-2. Criar roteiro com abertura, desenvolvimento, revisao e encerramento.
-3. Planejar os slides antes de gerar o PPTX.
-4. Criar o PPTX editavel usando o fluxo principal de `docs/fluxo-desenvolvimento-apresentacoes.md`.
-5. Renderizar todos os slides e revisar legibilidade: fonte >= 24 pt, branco, negrito nos destaques.
-6. Revisar adequacao infantil, fidelidade biblica, fontes, assets e QA visual, usando `templates/qa-apresentacao.md` como base.
-7. Importar para Google Slides somente quando isso for pedido ou necessario para colaboracao.
-8. Para qualquer apresentacao publicada no Drive, criar e manter `publicacao.json` com o vinculo da versao remota. Leia `docs/operacao-remota-e-drive.md` antes de publicar ou reconciliar edicoes feitas pelo celular.
-9. Registrar no manifesto o commit Git que originou a versao publicada e concluir o QA antes de mudar o estado para `publicado`.
+## Regras essenciais
 
-## Criterios de revisao
-
-Uma apresentacao so deve ser considerada pronta quando:
-
-- Todas as criancas conseguem ler os textos principais.
-- Cada slide tem pouco texto e mensagem clara.
-- A historia ou ensino biblico esta correto.
-- As imagens ajudam a explicar ou memorizar.
-- Ha momentos de pergunta, repeticao ou participacao.
-- O PPTX final e editavel e passou por renderizacao/QA visual.
+- Público: crianças de 4 a 13 anos.
+- Idioma final: português do Brasil (`pt-BR`) com ortografia oficial.
+- Apresentações: widescreen 16:9, fonte visível mínima de 24 pt, texto principal branco e alto contraste.
+- Conteúdo: linguagem simples, respeitosa, segura e biblicamente fiel.
+- Fonte oficial: `roteiro.md`, `gerar-pptx.js` e assets versionados; PPTX e Google Slides são artefatos publicados.
+- Uma apresentação só está pronta após renderização e QA visual de todos os slides.
+- Uma publicação no Drive exige `publicacao.json` atualizado e sem edição mobile pendente não reconciliada.

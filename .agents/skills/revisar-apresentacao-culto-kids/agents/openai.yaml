@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisar apresentação Culto Kids"
+  short_description: "Executa QA visual, bíblico e pedagógico"
+  default_prompt: "Use $revisar-apresentacao-culto-kids para revisar esta apresentação e registrar o QA."
