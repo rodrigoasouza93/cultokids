@@ -39,7 +39,7 @@ Apresentação: `culto-kids-2026-07-27-cuidando-do-irmao-v2.pptx`
 - Google Drive: V2 publicada como PPTX separado na pasta `Prontas para apresentar` em 14/07/2026.
 - Leitura remota: nome, formato, pasta, conteúdo essencial, notas e sequência de 12 slides conferidos.
 - `publicacao.json`: criado com o vínculo remoto.
-- Estado: `verificacao-pendente`, pois as fontes e os assets da V2 ainda não pertencem a um commit Git comprovável.
+- Estado: `publicado`; fontes, assets e artefato correspondentes registrados no commit `02a5109`.
 - Edição mobile pendente: não há na V2.
 
 ## Resultado

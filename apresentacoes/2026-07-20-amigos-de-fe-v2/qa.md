@@ -44,5 +44,5 @@ Apresentação: `culto-kids-2026-07-20-amigos-de-fe-v2.pptx`
 - Google Drive: V2 publicada como PPTX separado na pasta `Prontas para apresentar` em 14/07/2026.
 - Leitura remota: nome, formato, pasta, conteúdo essencial e sequência de 12 slides conferidos.
 - `publicacao.json`: criado com o vínculo remoto.
-- Estado: `verificacao-pendente`, pois as fontes da V2 ainda não pertencem a um commit Git comprovável.
+- Estado: `publicado`; fontes e artefato correspondentes registrados no commit `02a5109`.
 - Edição mobile pendente: não há.

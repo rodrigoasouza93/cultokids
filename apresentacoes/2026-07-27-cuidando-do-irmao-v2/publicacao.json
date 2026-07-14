@@ -17,8 +17,8 @@
     "url": "https://docs.google.com/presentation/d/11Xhbub6i_4oJDKE-hHHsjaIEV5QtYU9G/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true",
     "formato": "pptx",
     "publicado_em": "2026-07-14T17:12:27.506Z",
-    "versao_git": ""
+    "versao_git": "02a5109"
   },
-  "estado": "verificacao-pendente",
-  "observacoes": "V2 publicada como PPTX separado na pasta Prontas para apresentar. A leitura remota confirmou nome, formato, pasta, conteúdo essencial, notas e sequência de 12 slides. A fonte oficial e os assets da V2 ainda não pertencem a um commit Git; preencher versao_git e mudar o estado para publicado após versionar e comprovar a correspondência."
+  "estado": "publicado",
+  "observacoes": "V2 publicada como PPTX separado na pasta Prontas para apresentar. A leitura remota confirmou nome, formato, pasta, conteúdo essencial, notas e sequência de 12 slides. A fonte oficial e os assets correspondentes estão registrados no commit 02a5109."
 }
