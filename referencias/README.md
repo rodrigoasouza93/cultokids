@@ -8,6 +8,13 @@ Esta pasta guarda materiais usados como base para novas apresentacoes.
 - `apresentacoes/02-versiculos-pentateuco.pptx`: modelo de versiculos-chave com boa legibilidade e imagens em quase todos os slides.
 - `apresentacoes/03-versiculos-livros-historicos.pptx`: modelo inicial analisado para definir o estilo do projeto.
 
+## Roteiros
+
+- `roteiros/2026-06-uma-jogada-do-mestre/`: referências recebidas para junho de 2026.
+- `roteiros/2026-07-amigos-sao-presentes-de-deus/`: referências recebidas para julho de 2026.
+- `roteiros/2026-08-jesus-cuida-de-mim/`: roteiro de 31/08/2026 sobre Jesus, o Bom Pastor.
+- `roteiros/2026-09-os-milagres-de-jesus/`: sequência de setembro de 2026 sobre os milagres de Jesus.
+
 ## Como usar referencias
 
 - Use como orientacao de ritmo, estrutura e linguagem.
