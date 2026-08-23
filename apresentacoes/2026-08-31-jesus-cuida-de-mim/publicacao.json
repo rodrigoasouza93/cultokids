@@ -1,0 +1,24 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-08-31-jesus-cuida-de-mim",
+    "data": "2026-08-31",
+    "titulo": "Jesus cuida de mim"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "culto-kids-2026-08-31-jesus-cuida-de-mim.pptx"
+  },
+  "publicacao_drive": {
+    "pasta_id": "1SWf0gtLBg7CgS0hJ2XX0BhUjRCZyFWUo",
+    "arquivo_id": "",
+    "url": "",
+    "formato": "pptx",
+    "publicado_em": "",
+    "versao_git": ""
+  },
+  "estado": "rascunho",
+  "observacoes": "Apresentação criada localmente; publicação no Google Drive não solicitada."
+}
