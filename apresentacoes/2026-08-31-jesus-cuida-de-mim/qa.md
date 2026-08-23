@@ -70,8 +70,9 @@
 
 ## Publicação
 
-- Google Drive: não solicitado.
-- `publicacao.json`: criado em estado `rascunho`.
+- Google Drive: PPTX publicado em `Prontas para apresentar` e verificado por leitura remota.
+- Arquivo remoto: `199ol6HHca_nrnKZYPzJVcRautgd_qUOL`.
+- `publicacao.json`: atualizado para o estado `publicado`.
 - Edição mobile pendente: não há.
 
 ## Resultado
