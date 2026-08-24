@@ -1,10 +1,10 @@
-# QA — Culto Kids 31/08/2026 — Jesus cuida de mim
+# QA — Culto Kids 24/08/2026 — Jesus cuida de mim
 
 ## Identificação
 
 - Tema: Jesus é o Bom Pastor.
-- Data da aula: 31/08/2026.
-- Arquivo: `culto-kids-2026-08-31-jesus-cuida-de-mim.pptx`.
+- Data da aula: 24/08/2026.
+- Arquivo: `culto-kids-2026-08-24-jesus-cuida-de-mim.pptx`.
 - Total: 12 slides.
 - Público: crianças de 4 a 13 anos.
 - Revisor: Codex.
@@ -32,7 +32,7 @@
 
 ## Assets
 
-- Seis ilustrações geradas com OpenAI imagegen em `assets/gerados/2026-08-31-jesus-cuida-de-mim/`.
+- Seis ilustrações geradas com OpenAI imagegen em `assets/gerados/2026-08-24-jesus-cuida-de-mim/`.
 - Vovó Doçura: `assets/personagens/vovo-docura.png`, preservada no encerramento.
 - Imagens apropriadas à infância: sim.
 - Imagens escuras, violentas, assustadoras ou com texto incorporado: não.
@@ -67,17 +67,19 @@
 - Slide 4: “MEU NOME” e “MEU CORAÇÃO” padronizados em 26 pt, sem redução automática, e mantidos em uma linha.
 - Slide 6: “PROTEGE”, “FICA PERTO” e “DÁ SEGURANÇA” padronizados em 24 pt, sem redução automática, e mantidos em uma linha.
 - Após as correções dos slides 2, 4 e 6, o PPTX foi regenerado e reimportado; os 12 slides foram renderizados e reinspecionados individualmente.
+- Em 24/08/2026, a data da aula foi corrigida de 31/08/2026 para 24/08/2026; o slide 1 foi regenerado e todos os 12 slides foram renderizados novamente.
 
 ## Publicação
 
-- Google Drive: PPTX publicado em `Prontas para apresentar` e verificado por leitura remota.
-- Arquivo remoto: `199ol6HHca_nrnKZYPzJVcRautgd_qUOL`.
-- `publicacao.json`: atualizado para o estado `publicado`.
+- Google Drive: PPTX corrigido para 24/08/2026 publicado em `Prontas para apresentar` e verificado por leitura remota.
+- Arquivo remoto: `1O6RncEHEUpLk6G9GktZyT0zZxKjmxukA`.
+- Arquivo anterior de 31/08/2026: excluído permanentemente do Drive; a verificação posterior retornou `404 Not Found` e a listagem da pasta confirmou sua ausência.
+- `publicacao.json`: atualizado com o novo vínculo; estado `verificacao-pendente` porque as fontes publicadas ainda não pertencem a um commit Git.
 - Edição mobile pendente: não há.
 
 ## Resultado
 
 - Pendências críticas: nenhuma.
 - Pendências importantes: nenhuma.
-- Melhorias opcionais: nenhuma necessária para uso em aula.
+- Melhorias opcionais: após o commit das fontes, registrar o hash em `publicacao.json` e alterar o estado para `publicado`.
 - Status final: **aprovado**.

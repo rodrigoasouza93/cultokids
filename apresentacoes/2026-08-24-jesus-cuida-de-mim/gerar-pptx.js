@@ -8,25 +8,25 @@ const require = createRequire(import.meta.url);
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = process.env.PROJECT_ROOT || path.resolve(SCRIPT_DIR, "../..");
 const MODEL_PPTX = process.env.MODEL_PPTX || path.join(PROJECT_ROOT, "templates/apresentacoes/caminhos-de-luz/modelo-caminhos-de-luz.pptx");
-// No fluxo de template-following, TEMPLATE_STARTER_PPTX aponta para tmp/2026-08-31-jesus-cuida-de-mim/template-starter.pptx,
+// No fluxo de template-following, TEMPLATE_STARTER_PPTX aponta para tmp/2026-08-24-jesus-cuida-de-mim/template-starter.pptx,
 // que é importado abaixo por PresentationFile.importPptx antes das edições.
 const STARTER_PPTX = process.env.TEMPLATE_STARTER_PPTX || MODEL_PPTX;
-const OUTPUT_PPTX = process.env.OUTPUT_PPTX || path.join(SCRIPT_DIR, "culto-kids-2026-08-31-jesus-cuida-de-mim.pptx");
-const WORKSPACE = process.env.OUTPUT_DIR || path.join(PROJECT_ROOT, "tmp/2026-08-31-jesus-cuida-de-mim/final");
+const OUTPUT_PPTX = process.env.OUTPUT_PPTX || path.join(SCRIPT_DIR, "culto-kids-2026-08-24-jesus-cuida-de-mim.pptx");
+const WORKSPACE = process.env.OUTPUT_DIR || path.join(PROJECT_ROOT, "tmp/2026-08-24-jesus-cuida-de-mim/final");
 
 const assets = {
-  cover: "assets/gerados/2026-08-31-jesus-cuida-de-mim/01-capa-bom-pastor.png",
-  care: "assets/gerados/2026-08-31-jesus-cuida-de-mim/02-jesus-cuida-da-ovelha.png",
-  protect: "assets/gerados/2026-08-31-jesus-cuida-de-mim/03-bom-pastor-protege.png",
-  resurrection: "assets/gerados/2026-08-31-jesus-cuida-de-mim/04-cruz-e-tumulo-vazio.png",
-  craft: "assets/gerados/2026-08-31-jesus-cuida-de-mim/05-atividade-ovelhinha.png",
-  prayer: "assets/gerados/2026-08-31-jesus-cuida-de-mim/06-criancas-oram.png"
+  cover: "assets/gerados/2026-08-24-jesus-cuida-de-mim/01-capa-bom-pastor.png",
+  care: "assets/gerados/2026-08-24-jesus-cuida-de-mim/02-jesus-cuida-da-ovelha.png",
+  protect: "assets/gerados/2026-08-24-jesus-cuida-de-mim/03-bom-pastor-protege.png",
+  resurrection: "assets/gerados/2026-08-24-jesus-cuida-de-mim/04-cruz-e-tumulo-vazio.png",
+  craft: "assets/gerados/2026-08-24-jesus-cuida-de-mim/05-atividade-ovelhinha.png",
+  prayer: "assets/gerados/2026-08-24-jesus-cuida-de-mim/06-criancas-oram.png"
 };
 
 const textEdits = [
   [1, "AMIGOS\nDE FÉ", "JESUS É\nMEU PASTOR"],
   [1, "Servimos a Jesus juntos", "Jesus cuida de mim!"],
-  [1, "20 DE JULHO DE 2026", "31 DE AGOSTO DE\n2026"],
+  [1, "20 DE JULHO DE 2026", "24 DE AGOSTO DE\n2026"],
   [2, "DIA DO AMIGO", "O QUE FAZ UM PASTOR?"],
   [2, "Uma boa amizade\né presente de Deus", "Ele conhece, guia\ne protege as ovelhas"],
   [2, "Que presente uma boa amizade traz?", "Jesus é o nosso Bom Pastor!"],
@@ -95,16 +95,16 @@ const imageEdits = [
 ];
 
 const notes = [
-  `Apresente a frase central e peça que todos repitam: Jesus cuida de mim!\n\n[Sources]\n- Bíblia: João 10:11-15; Salmo 23:1-4.\n- Imagem: assets/gerados/2026-08-31-jesus-cuida-de-mim/01-capa-bom-pastor.png; gerada com OpenAI imagegen em 23/08/2026.`,
-  `Pergunte o que um pastor faz. Explique: ele conhece, guia, alimenta e protege as ovelhas.\n\n[Sources]\n- Bíblia: João 10:11-15; Salmo 23:1-4.\n- Imagem: assets/gerados/2026-08-31-jesus-cuida-de-mim/02-jesus-cuida-da-ovelha.png; gerada com OpenAI imagegen em 23/08/2026.`,
-  `Leia João 10:11. O slide mostra apenas a primeira frase para facilitar a memorização. Repita: Jesus cuida de mim.\n\n[Sources]\n- Bíblia: João 10:11, NVI, conforme o roteiro-base.\n- Imagem: assets/gerados/2026-08-31-jesus-cuida-de-mim/01-capa-bom-pastor.png; gerada com OpenAI imagegen em 23/08/2026.`,
-  `Explique que Jesus conhece cada pessoa. Ele sabe nosso nome e percebe quando estamos felizes, tristes ou com medo.\n\n[Sources]\n- Bíblia: João 10:14.\n- Imagem: assets/gerados/2026-08-31-jesus-cuida-de-mim/02-jesus-cuida-da-ovelha.png; gerada com OpenAI imagegen em 23/08/2026.`,
-  `Leia Salmo 23:1. Diga que Deus pode nos orientar e cuidar de nós por meio de pessoas responsáveis.\n\n[Sources]\n- Bíblia: Salmo 23:1-4.\n- Imagem: assets/gerados/2026-08-31-jesus-cuida-de-mim/02-jesus-cuida-da-ovelha.png; gerada com OpenAI imagegen em 23/08/2026.`,
-  `Reforce: um bom pastor não abandona as ovelhas. Quando algo ruim acontecer, a criança deve procurar um adulto responsável.\n\n[Sources]\n- Bíblia: João 10:11-15.\n- Imagem: assets/gerados/2026-08-31-jesus-cuida-de-mim/03-bom-pastor-protege.png; gerada com OpenAI imagegen em 23/08/2026.`,
-  `Explique de forma simples e sem detalhes assustadores: Jesus mostrou seu amor ao morrer por nós e depois ressuscitou.\n\n[Sources]\n- Bíblia: João 10:11.\n- Imagem: assets/gerados/2026-08-31-jesus-cuida-de-mim/04-cruz-e-tumulo-vazio.png; gerada com OpenAI imagegen em 23/08/2026.`,
-  `Leia cada situação e permita que as crianças indiquem quando já precisaram de ajuda, sem pedir relatos pessoais. Repita: posso orar e pedir ajuda.\n\n[Sources]\n- Aplicação pedagógica baseada em João 10:11-15 e Salmo 23:1-4.\n- Imagem: assets/gerados/2026-08-31-jesus-cuida-de-mim/06-criancas-oram.png; gerada com OpenAI imagegen em 23/08/2026.`,
-  `Pratique os três passos em voz alta: orar, pedir ajuda, confiar em Jesus. Reforce que pedir ajuda a um adulto responsável é uma atitude de coragem.\n\n[Sources]\n- Aplicação pedagógica baseada em João 10:11-15 e Salmo 23:1-4.\n- Imagem: assets/gerados/2026-08-31-jesus-cuida-de-mim/06-criancas-oram.png; gerada com OpenAI imagegen em 23/08/2026.`,
-  `Entregue a ovelha de papel. As crianças decoram com algodão e escrevem Jesus cuida de mim. As maiores acrescentam João 10:11.\n\n[Sources]\n- Atividade fornecida no roteiro-base.\n- Imagem: assets/gerados/2026-08-31-jesus-cuida-de-mim/05-atividade-ovelhinha.png; gerada com OpenAI imagegen em 23/08/2026.`,
+  `Apresente a frase central e peça que todos repitam: Jesus cuida de mim!\n\n[Sources]\n- Bíblia: João 10:11-15; Salmo 23:1-4.\n- Imagem: assets/gerados/2026-08-24-jesus-cuida-de-mim/01-capa-bom-pastor.png; gerada com OpenAI imagegen em 23/08/2026.`,
+  `Pergunte o que um pastor faz. Explique: ele conhece, guia, alimenta e protege as ovelhas.\n\n[Sources]\n- Bíblia: João 10:11-15; Salmo 23:1-4.\n- Imagem: assets/gerados/2026-08-24-jesus-cuida-de-mim/02-jesus-cuida-da-ovelha.png; gerada com OpenAI imagegen em 23/08/2026.`,
+  `Leia João 10:11. O slide mostra apenas a primeira frase para facilitar a memorização. Repita: Jesus cuida de mim.\n\n[Sources]\n- Bíblia: João 10:11, NVI, conforme o roteiro-base.\n- Imagem: assets/gerados/2026-08-24-jesus-cuida-de-mim/01-capa-bom-pastor.png; gerada com OpenAI imagegen em 23/08/2026.`,
+  `Explique que Jesus conhece cada pessoa. Ele sabe nosso nome e percebe quando estamos felizes, tristes ou com medo.\n\n[Sources]\n- Bíblia: João 10:14.\n- Imagem: assets/gerados/2026-08-24-jesus-cuida-de-mim/02-jesus-cuida-da-ovelha.png; gerada com OpenAI imagegen em 23/08/2026.`,
+  `Leia Salmo 23:1. Diga que Deus pode nos orientar e cuidar de nós por meio de pessoas responsáveis.\n\n[Sources]\n- Bíblia: Salmo 23:1-4.\n- Imagem: assets/gerados/2026-08-24-jesus-cuida-de-mim/02-jesus-cuida-da-ovelha.png; gerada com OpenAI imagegen em 23/08/2026.`,
+  `Reforce: um bom pastor não abandona as ovelhas. Quando algo ruim acontecer, a criança deve procurar um adulto responsável.\n\n[Sources]\n- Bíblia: João 10:11-15.\n- Imagem: assets/gerados/2026-08-24-jesus-cuida-de-mim/03-bom-pastor-protege.png; gerada com OpenAI imagegen em 23/08/2026.`,
+  `Explique de forma simples e sem detalhes assustadores: Jesus mostrou seu amor ao morrer por nós e depois ressuscitou.\n\n[Sources]\n- Bíblia: João 10:11.\n- Imagem: assets/gerados/2026-08-24-jesus-cuida-de-mim/04-cruz-e-tumulo-vazio.png; gerada com OpenAI imagegen em 23/08/2026.`,
+  `Leia cada situação e permita que as crianças indiquem quando já precisaram de ajuda, sem pedir relatos pessoais. Repita: posso orar e pedir ajuda.\n\n[Sources]\n- Aplicação pedagógica baseada em João 10:11-15 e Salmo 23:1-4.\n- Imagem: assets/gerados/2026-08-24-jesus-cuida-de-mim/06-criancas-oram.png; gerada com OpenAI imagegen em 23/08/2026.`,
+  `Pratique os três passos em voz alta: orar, pedir ajuda, confiar em Jesus. Reforce que pedir ajuda a um adulto responsável é uma atitude de coragem.\n\n[Sources]\n- Aplicação pedagógica baseada em João 10:11-15 e Salmo 23:1-4.\n- Imagem: assets/gerados/2026-08-24-jesus-cuida-de-mim/06-criancas-oram.png; gerada com OpenAI imagegen em 23/08/2026.`,
+  `Entregue a ovelha de papel. As crianças decoram com algodão e escrevem Jesus cuida de mim. As maiores acrescentam João 10:11.\n\n[Sources]\n- Atividade fornecida no roteiro-base.\n- Imagem: assets/gerados/2026-08-24-jesus-cuida-de-mim/05-atividade-ovelhinha.png; gerada com OpenAI imagegen em 23/08/2026.`,
   `Faça uma pergunta por vez e dê espaço para respostas curtas. Conclua repetindo: Jesus cuida de mim.\n\n[Sources]\n- Revisão baseada em João 10:11-15 e Salmo 23:1-4.\n- Imagens geradas com OpenAI imagegen em 23/08/2026 e registradas no roteiro.`,
   `Apresente o desafio. Depois ore: Jesus, obrigado porque o Senhor é o nosso Bom Pastor. Ajuda-nos a confiar em Ti. Amém.\n\n[Sources]\n- Bíblia: João 10:11-15; Salmo 23:1-4.\n- Personagem: assets/personagens/vovo-docura.png, asset aprovado do projeto.`
 ];

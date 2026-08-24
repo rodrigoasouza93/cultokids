@@ -1,0 +1,24 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-08-24-jesus-cuida-de-mim",
+    "data": "2026-08-24",
+    "titulo": "Jesus cuida de mim"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "culto-kids-2026-08-24-jesus-cuida-de-mim.pptx"
+  },
+  "publicacao_drive": {
+    "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+    "arquivo_id": "1O6RncEHEUpLk6G9GktZyT0zZxKjmxukA",
+    "url": "https://docs.google.com/presentation/d/1O6RncEHEUpLk6G9GktZyT0zZxKjmxukA/edit?usp=drivesdk",
+    "formato": "pptx",
+    "publicado_em": "2026-08-24T10:59:58.999Z",
+    "versao_git": ""
+  },
+  "estado": "verificacao-pendente",
+  "observacoes": "PPTX de 24/08/2026 publicado em Prontas para apresentar. A leitura remota confirmou o nome, o formato, os 12 slides e a data visível na capa. O arquivo remoto anterior, identificado como 31/08/2026 e vinculado ao ID 199ol6HHca_nrnKZYPzJVcRautgd_qUOL, foi excluído permanentemente. Não há edição mobile pendente. A versão Git permanece vazia porque as fontes publicadas ainda estão no worktree e não pertencem a um commit; após o commit, registrar o hash e alterar o estado para publicado."
+}

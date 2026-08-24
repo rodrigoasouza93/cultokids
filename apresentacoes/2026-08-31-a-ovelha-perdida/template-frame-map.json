@@ -1,0 +1,17 @@
+{
+  "outputSlides": [
+    {"outputSlide":1,"sourceSlide":1,"narrativeRole":"capa e mensagem central","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/k3yl0zql","sh/7qp4be9c","sh/65g3298r"]},{"action":"replace","sourceElementId":"im/cj21o7ed"}]},
+    {"outputSlide":2,"sourceSlide":2,"narrativeRole":"revisão da aula do Bom Pastor","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/ozy1ofad","sh/b29kza94","sh/a10jqpsj"]},{"action":"replace","sourceElementId":"im/8fa1g3ix"}]},
+    {"outputSlide":3,"sourceSlide":3,"narrativeRole":"a ovelha se perdeu","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/d0jax03i","sh/298ryl4v","sh/3ah8rqlg","sh/obq90bml"]},{"action":"replace","sourceElementId":"im/8v25wni5"}]},
+    {"outputSlide":4,"sourceSlide":4,"narrativeRole":"o pastor percebe a ausência","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/0ba143al","sh/rm1k7yt4","sh/ql8jytsj","sh/doj29oba","sh/sna103ap"]},{"action":"replace","sourceElementId":"im/y5cbel0j"}]},
+    {"outputSlide":5,"sourceSlide":5,"narrativeRole":"o pastor começa a busca","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/z2tcnm5s","sh/yhkbe1o7","sh/l4bupwny","sh/032tgr6d"]},{"action":"replace","sourceElementId":"im/rqdw7qls"}]},
+    {"outputSlide":6,"sourceSlide":6,"narrativeRole":"o pastor procura até encontrar","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/87ipkzal","sh/98rqt4r6","sh/ml07i9sv","sh/7m98ru9g","sh/oryp8fah"]},{"action":"replace","sourceElementId":"im/0vel47m1"}]},
+    {"outputSlide":7,"sourceSlide":7,"narrativeRole":"o pastor volta alegre","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/cb2tkvap","sh/dcbud0ra","sh/ydkbm5sv","sh/zedcfa9g","sh/kzmdova1"]},{"action":"replace","sourceElementId":"im/4ralkf6t"}]},
+    {"outputSlide":8,"sourceSlide":8,"narrativeRole":"arrependimento explicado de forma simples","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/g72x4zyd","sh/ri9g7uhw","sh/6h0fypgb","sh/tkby9kzm","sh/sjix0zy1","sh/je9g3ahk"]},{"action":"replace","sourceElementId":"im/jyl0fqxw"}]},
+    {"outputSlide":9,"sourceSlide":9,"narrativeRole":"atividade cooperativa de busca","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/2xsjepgb","sh/nex4jq5k","sh/mdonql4z","sh/9gzml0nq","sh/ofq5svm5","sh/bih4na5w","sh/ah8nu54b","sh/oza1gfyh"]},{"action":"replace","sourceElementId":"im/gbqpwful"}]},
+    {"outputSlide":10,"sourceSlide":10,"narrativeRole":"três atitudes para ficar perto de Jesus","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/cbu58j2h","sh/zelojyl8","sh/ydcnatkn","sh/l036l83y","sh/kzu5c32t","sh/725onyl4"]},{"action":"replace","sourceElementId":"im/fm9sbalk"}]},
+    {"outputSlide":11,"sourceSlide":11,"narrativeRole":"fechamento e revisão de agosto","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/zaxs3yhc","sh/n69grmpw","sh/72t03qp0","sh/mdobedg3"]},{"action":"replace","sourceElementIds":["im/nipo3q14","im/mxg7ulkj","im/idkrmp4r"]}]},
+    {"outputSlide":12,"sourceSlide":12,"narrativeRole":"desafio, oração e encerramento","reuseMode":"duplicate-slide","editTargets":[{"action":"rewrite","shapeIds":["sh/0f2lgnmp","sh/ra943il8","sh/q903ad4n","sh/b6d4f2lc"]},{"action":"keep","sourceElementId":"im/qp47yl47"}]}
+  ],
+  "omittedSourceSlides": []
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-08-31-a-ovelha-perdida",
+    "data": "2026-08-31",
+    "titulo": "A Ovelha Perdida"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "culto-kids-2026-08-31-a-ovelha-perdida.pptx"
+  },
+  "publicacao_drive": {
+    "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+    "arquivo_id": "1FYAC4c6NMQroe9S9xjtm0KyszPSrSWbz",
+    "url": "https://docs.google.com/presentation/d/1FYAC4c6NMQroe9S9xjtm0KyszPSrSWbz/edit?usp=drivesdk",
+    "formato": "pptx",
+    "publicado_em": "2026-08-24T12:09:17.608Z",
+    "versao_git": ""
+  },
+  "estado": "verificacao-pendente",
+  "observacoes": "PPTX de 31/08/2026 publicado em Prontas para apresentar. A leitura remota confirmou o nome, o formato, o tamanho de 30.719.826 bytes, os 12 slides, a data visível na capa e o conteúdo essencial de Lucas 15:1-7. Não há edição mobile pendente. A versão Git permanece vazia porque as fontes publicadas ainda estão no worktree e não pertencem a um commit; após o commit, registrar o hash e alterar o estado para publicado."
+}

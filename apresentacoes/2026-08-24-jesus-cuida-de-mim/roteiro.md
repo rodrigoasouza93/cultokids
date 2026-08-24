@@ -1,14 +1,14 @@
-# Culto Kids — Aula de 31/08/2026
+# Culto Kids — Aula de 24/08/2026
 
 Tema da aula: Jesus é o Bom Pastor
 
 Tema central: Jesus me conhece, me ama e cuida de mim.
 
-Fonte do roteiro-base: `referencias/roteiros/2026-08-jesus-cuida-de-mim/roteiro-2026-08-31-jesus-cuida-de-mim.md`, fornecido pelo responsável do projeto em 23/08/2026.
+Fonte do roteiro-base: `referencias/roteiros/2026-08-jesus-cuida-de-mim/roteiro-2026-08-31-jesus-cuida-de-mim.md`, fornecido pelo responsável do projeto em 23/08/2026. A data foi corrigida para 24/08/2026 por orientação do responsável em 24/08/2026.
 
 ## Briefing
 
-- Data prevista: 31/08/2026.
+- Data prevista: 24/08/2026.
 - Público: crianças de 4 a 13 anos.
 - Duração: aula/culto infantil.
 - Personagem de apoio: Vovó Doçura no encerramento.
@@ -98,18 +98,18 @@ Oração: “Jesus, obrigado porque o Senhor é o nosso Bom Pastor. Obrigado por
 
 Ilustrações geradas com a ferramenta integrada `imagegen` em 23/08/2026, no estilo de livro bíblico infantil, sem texto incorporado:
 
-- `assets/gerados/2026-08-31-jesus-cuida-de-mim/01-capa-bom-pastor.png`
-- `assets/gerados/2026-08-31-jesus-cuida-de-mim/02-jesus-cuida-da-ovelha.png`
-- `assets/gerados/2026-08-31-jesus-cuida-de-mim/03-bom-pastor-protege.png`
-- `assets/gerados/2026-08-31-jesus-cuida-de-mim/04-cruz-e-tumulo-vazio.png`
-- `assets/gerados/2026-08-31-jesus-cuida-de-mim/05-atividade-ovelhinha.png`
-- `assets/gerados/2026-08-31-jesus-cuida-de-mim/06-criancas-oram.png`
+- `assets/gerados/2026-08-24-jesus-cuida-de-mim/01-capa-bom-pastor.png`
+- `assets/gerados/2026-08-24-jesus-cuida-de-mim/02-jesus-cuida-da-ovelha.png`
+- `assets/gerados/2026-08-24-jesus-cuida-de-mim/03-bom-pastor-protege.png`
+- `assets/gerados/2026-08-24-jesus-cuida-de-mim/04-cruz-e-tumulo-vazio.png`
+- `assets/gerados/2026-08-24-jesus-cuida-de-mim/05-atividade-ovelhinha.png`
+- `assets/gerados/2026-08-24-jesus-cuida-de-mim/06-criancas-oram.png`
 
 Fontes bíblicas indicadas no roteiro-base: João 10:11-15; Salmo 23:1-4; citações identificadas como NVI.
 
 ## Entrega
 
 - Fonte oficial: este `roteiro.md`, `gerar-pptx.js` e os assets versionados.
-- Artefato: `culto-kids-2026-08-31-jesus-cuida-de-mim.pptx`.
+- Artefato: `culto-kids-2026-08-24-jesus-cuida-de-mim.pptx`.
 - Publicação no Drive: não solicitada nesta etapa.
 - QA: renderizar e revisar todos os 12 slides antes da entrega.
