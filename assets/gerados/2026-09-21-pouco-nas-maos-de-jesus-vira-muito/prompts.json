@@ -1,0 +1,45 @@
+{
+  "tool": "image_gen.imagegen",
+  "images": [
+    {
+      "name": "01-capa",
+      "prompt": "Use case illustration-story. Create one children's Bible teaching illustration, polished flat vector-like raster art, warm joyful colors, dark blue outlines, softly rounded shapes, safe for ages 4–13. First-century Galilee, brown-skinned Middle Eastern people, Jesus with shoulder-length brown hair, beard, cream tunic and coral sash. No text, no numbers, no watermark. Wide 16:9 landscape cover. On the RIGHT HALF Jesus smiles beside a young boy with a basket of bread and fish, green hillside and seated crowd far behind. LEFT HALF mostly quiet blue sky and simple landscape for later editable title overlay. Gentle sunny scene, clean readable silhouettes.",
+      "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-6b3cb3de-34be-44a3-b385-96283dbb6818.png"
+    },
+    {
+      "name": "02-cinco-paes",
+      "prompt": "Use case illustration-story. Create one children's Bible teaching illustration, polished flat vector-like raster art, warm joyful colors, dark blue outlines, softly rounded shapes, safe for ages 4–13. First-century Galilee, brown-skinned Middle Eastern people, Jesus with shoulder-length brown hair, beard, cream tunic and coral sash. No text, no numbers, no watermark. Square still life for children to count: EXACTLY FIVE distinct small oval golden barley loaves, arranged three on top and two below, and EXACTLY TWO small whole cooked fish below the loaves. Each object separated, all seven objects fully visible on a cream cloth. No basket, no people, no additional bread or fish. Simple light blue background.",
+      "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-e7198865-2c99-40ce-81e5-c85e28840104.png"
+    },
+    {
+      "name": "03-multidao",
+      "prompt": "Use case illustration-story. Create one children's Bible teaching illustration, polished flat vector-like raster art, warm joyful colors, dark blue outlines, softly rounded shapes, safe for ages 4–13. First-century Galilee, brown-skinned Middle Eastern people, Jesus with shoulder-length brown hair, beard, cream tunic and coral sash. No text, no numbers, no watermark. Square scene: Jesus and two disciples stand in foreground looking compassionately at a large crowd sitting on grassy hillside. Adults and children, peaceful expressions. Wide enough to communicate many people with simple faces, no bread shown yet, no text.",
+      "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-20264730-8c79-4ba8-b6d3-84e235aff24d.png"
+    },
+    {
+      "name": "04-menino",
+      "prompt": "Use case illustration-story. Create one children's Bible teaching illustration, polished flat vector-like raster art, warm joyful colors, dark blue outlines, softly rounded shapes, safe for ages 4–13. First-century Galilee, brown-skinned Middle Eastern people, Jesus with shoulder-length brown hair, beard, cream tunic and coral sash. No text, no numbers, no watermark. Square scene: a smiling young boy in teal tunic and sandals stands beside the adult disciple Andrew in ochre robe. Boy holds a small basket with a few small barley loaves and two fish visible. Both whole bodies visible, open grassy background. Focus is the child and small amount of food.",
+      "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-32e0a1cf-b25b-4a65-9b02-91942c876167.png"
+    },
+    {
+      "name": "05-agradeceu",
+      "prompt": "Use case illustration-story. One square children's Bible teaching illustration. Polished flat vector-like raster art, warm joyful colors, dark blue outlines, softly rounded shapes, safe ages 4–13. No text, numbers or watermark. First-century Galilee, brown-skinned Middle Eastern people. Jesus has shoulder-length brown hair, beard, cream tunic and coral sash. Jesus seated on grassy hillside holding a loaf and looking peacefully upward in thanks to God, basket with a few loaves and fish nearby, two attentive disciples. Large simple foreground characters. No glow or magic rays.",
+      "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-429b2bae-1ab7-4229-85ec-a5757993915c.png"
+    },
+    {
+      "name": "06-todos-comeram",
+      "prompt": "Use case illustration-story. One square children's Bible teaching illustration. Polished flat vector-like raster art, warm joyful colors, dark blue outlines, softly rounded shapes, safe ages 4–13. No text, numbers or watermark. First-century Galilee, brown-skinned Middle Eastern people. Jesus has shoulder-length brown hair, beard, cream tunic and coral sash. A joyful group of adults and children seated in grass eating bread and fish. Jesus giving bread to a seated person. Include a few small groups far behind to suggest large crowd. Clear friendly foreground, no tiny detail.",
+      "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-7d85caa7-aaa6-4b17-a398-f9d39c89b56c.png"
+    },
+    {
+      "name": "07-doze-cestos",
+      "prompt": "Use case illustration-story. One square children's Bible teaching illustration. Polished flat vector-like raster art, warm joyful colors, dark blue outlines, softly rounded shapes, safe ages 4–13. No text, numbers or watermark. First-century Galilee, brown-skinned Middle Eastern people. Jesus has shoulder-length brown hair, beard, cream tunic and coral sash. EXACTLY TWELVE wicker baskets full of leftover bread pieces. Arrange in THREE clearly separated rows of FOUR baskets on a simple grassy ground with light blue sky backdrop. All twelve fully visible, do not overlap. No people. Not whole loaves, bread pieces. Clean counting illustration.",
+      "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-e93b1e0a-7287-4fa7-923f-4d4fbe9a198f.png"
+    },
+    {
+      "name": "08-minha-cestinha",
+      "prompt": "Use case illustration-story. One square children's Bible teaching illustration. Polished flat vector-like raster art, warm joyful colors, dark blue outlines, softly rounded shapes, safe ages 4–13. No text, numbers or watermark. First-century Galilee, brown-skinned Middle Eastern people. Jesus has shoulder-length brown hair, beard, cream tunic and coral sash. Modern Brazilian children in a church classroom drawing pictures inside outlines of baskets on sheets of paper, colored pencils, kind female teacher. One child's paper large in foreground shows simple basket outline with small drawing of helping hands inside. Joyful inclusive children with different skin tones, simple scene, no text or numbers.",
+      "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-6bb25e7c-68a7-46b9-b806-5e419b311040.png"
+    }
+  ]
+}

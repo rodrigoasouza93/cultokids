@@ -1,0 +1,6 @@
+{
+  "tool": "image_gen.imagegen",
+  "name": "01-capa-v3.png",
+  "prompt": "Precise edit of this image. There are THREE fish in the basket: one large in front left, one behind at the top, one at the right. DELETE ALL THREE existing fish completely. Replace them with ONLY TWO small golden brown fish, each fully separate, lying side by side horizontally on the cloth in right half of basket. TWO fish with TWO heads and TWO tails. Leave the FIVE bread rolls unchanged. Keep Jesus, child in teal, background, entire composition, dimensions unchanged. This is a counting teaching image, exactly TWO fish is mandatory. No text.",
+  "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-676a7515-5088-4120-b942-8fa86d4748e6.png"
+}

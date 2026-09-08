@@ -1,0 +1,17 @@
+{
+  "tool": "image_gen.imagegen",
+  "images": [
+    {
+      "name": "01-capa-v2",
+      "file": "01-capa.png",
+      "prompt": "Edit this illustration, preserving the entire composition, dimensions, background, Jesus, faces and style. In the basket there are currently THREE fish heads. Remove the EXTRA middle/back fish so that there are EXACTLY TWO fish total with TWO heads, not three. Keep EXACTLY FIVE loaves as now. Change the boy's clothing to one plain teal tunic to match the other story illustrations, remove his head covering and brown vest. Everything else unchanged. No text.",
+      "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-d0e05f0b-92c0-4ab6-bbde-2cb47ae315f0.png"
+    },
+    {
+      "name": "08-minha-cestinha-v2",
+      "file": "08-minha-cestinha.png",
+      "prompt": "Edit this illustration: remove only the adult man with cream robe and coral sash standing in the upper left, seamlessly fill that area with the classroom wall and window. This is a modern classroom activity, with ONLY the existing female teacher and four modern children. Preserve all children, their drawings, hands, female teacher, colors, crop and illustration style. No other changes, no text.",
+      "source": "/Users/rodrigosouza/.codex/generated_images/01a082e0-48bf-7a00-b674-b6c46ce57008/exec-97962853-51af-4ade-8580-bf93f85d6232.png"
+    }
+  ]
+}
