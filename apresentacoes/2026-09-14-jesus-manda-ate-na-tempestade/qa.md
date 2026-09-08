@@ -50,7 +50,7 @@ Após o ajuste do slide 11, todos os slides foram regenerados. O slide 11 foi re
 - Geometria, quantidade de slides e política de fontes: aprovadas, sem achados ou alertas.
 - Reimportação pelo Artifact Tool: aprovada.
 - Inspeção visual realizada nas renderizações do Artifact Tool. Não foi feita inspeção no aplicativo PowerPoint nem em um projetor físico.
-- PDF e publicação remota não solicitados.
+- PDF não solicitado. Publicação remota autorizada pelo usuário após a aprovação da apresentação.
 
 ## Assets e rastreabilidade
 
@@ -73,6 +73,11 @@ Após o ajuste do slide 11, todos os slides foram regenerados. O slide 11 foi re
 
 ## Publicação e pendências
 
-- Entrega local concluída. Google Drive e Google Slides: não publicados nesta tarefa.
-- Edição mobile: não aplicável, sem artefato remoto desta aula.
+- Entrega local concluída e PPTX publicado na pasta oficial “Prontas para apresentar” em 08/09/2026.
+- [Arquivo no Drive](https://docs.google.com/presentation/d/1GuvE4DJmnuLDmYiYap4aKdmfr-ZeLama/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true).
+- ID remoto: `1GuvE4DJmnuLDmYiYap4aKdmfr-ZeLama`.
+- Leitura remota confirmou nome, formato PPTX, pasta, 28.891.581 bytes, 12 slides, data da capa, adaptação de Marcos 4:41, atividade, aplicação e notas do professor.
+- Manifesto: `publicacao.json`, estado `publicado`.
+- Commit de origem: `ba219f6a4a6f0445174c456c55f6e21069e61324`, contendo fontes, assets e artefato aprovado.
+- Edição mobile pendente: não há.
 - Pendências críticas: nenhuma.

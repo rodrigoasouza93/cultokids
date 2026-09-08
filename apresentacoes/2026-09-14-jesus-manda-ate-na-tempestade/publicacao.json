@@ -1,0 +1,24 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-09-14-jesus-manda-ate-na-tempestade",
+    "data": "2026-09-14",
+    "titulo": "Jesus manda até na tempestade"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "culto-kids-2026-09-14-jesus-manda-ate-na-tempestade.pptx"
+  },
+  "publicacao_drive": {
+    "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+    "arquivo_id": "1GuvE4DJmnuLDmYiYap4aKdmfr-ZeLama",
+    "url": "https://docs.google.com/presentation/d/1GuvE4DJmnuLDmYiYap4aKdmfr-ZeLama/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true",
+    "formato": "pptx",
+    "publicado_em": "2026-09-08T15:31:23.518Z",
+    "versao_git": "ba219f6a4a6f0445174c456c55f6e21069e61324"
+  },
+  "estado": "publicado",
+  "observacoes": "Publicação autorizada após aprovação do usuário. PPTX enviado à pasta Prontas para apresentar. Leitura remota confirmou nome, formato PPTX, pasta, tamanho de 28.891.581 bytes, 12 slides, data de 14/09/2026, adaptação de Marcos 4:41 e notas do professor. O commit de origem contém roteiro, gerador, PPTX aprovado e assets; SHA-256 local do artefato enviado: ed1f9091cf375958f9160fc7d417b29d408a953fffd9d8798908c2e2257b9129. Não há edição mobile pendente."
+}
