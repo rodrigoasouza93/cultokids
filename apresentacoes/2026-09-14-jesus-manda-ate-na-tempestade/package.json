@@ -1,0 +1,9 @@
+{
+  "name": "culto-kids-2026-09-14-tempestade",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node gerar-pptx.js"
+  },
+  "description": "PPTX editável com @oai/artifact-tool do runtime fornecido pelo Codex."
+}
