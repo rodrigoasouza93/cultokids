@@ -29,5 +29,5 @@ Estado no remapeamento: quatro roteiros de referência disponíveis; apresentaç
 ## Produção das apresentações
 
 - 14/09/2026: [apresentação criada](../apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/roteiro.md), com 12 slides, PPTX editável e QA visual concluído em 08/09/2026. Aprovada pelo usuário e publicada no Drive; vínculo em [publicacao.json](../apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/publicacao.json).
-- 21/09/2026: [apresentação criada](../apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/roteiro.md), com 12 slides e PPTX editável. Resultado da revisão em [qa.md](../apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/qa.md). Ainda não publicada no Drive.
+- 21/09/2026: [apresentação criada](../apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/roteiro.md), com 12 slides e PPTX editável. Resultado da revisão em [qa.md](../apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/qa.md). Aprovada pelo usuário e publicada no Drive; vínculo em [publicacao.json](../apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/publicacao.json).
 - 28/09 e 05/10/2026: roteiros de referência disponíveis; apresentações ainda não criadas.

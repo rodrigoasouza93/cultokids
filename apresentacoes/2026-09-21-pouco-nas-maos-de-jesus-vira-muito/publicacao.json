@@ -1,0 +1,24 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-09-21-pouco-nas-maos-de-jesus-vira-muito",
+    "data": "2026-09-21",
+    "titulo": "Pouco nas mãos de Jesus vira muito"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "culto-kids-2026-09-21-pouco-nas-maos-de-jesus-vira-muito.pptx"
+  },
+  "publicacao_drive": {
+    "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+    "arquivo_id": "14WhBno5LuNwlPWbxRydQ0trEAJTSmyzQ",
+    "url": "https://docs.google.com/presentation/d/14WhBno5LuNwlPWbxRydQ0trEAJTSmyzQ/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true",
+    "formato": "pptx",
+    "publicado_em": "2026-09-08T21:37:47.836Z",
+    "versao_git": "be2771eed5649bbdb3470ed1ef4607c6894586dd"
+  },
+  "estado": "publicado",
+  "observacoes": "Publicação autorizada após aprovação do usuário. PPTX enviado à pasta Prontas para apresentar. Leitura remota confirmou título, formato PPTX, pasta, tamanho de 28.025.994 bytes, 12 slides, data de 21/09/2026, adaptação de João 6:9, atividade Minha cestinha e notas do professor. Commit de origem contém roteiro, gerador, PPTX aprovado e assets. SHA-256 local do artefato enviado: 3c406ea1817a5bda791118aae800171896f7def77a5e362d7e0a1bc19a8b0dd9. Sem edição mobile pendente."
+}

@@ -68,9 +68,9 @@
 
 ## Publicação e continuidade
 
-- Publicação no Drive: não realizada nesta tarefa.
-- `publicacao.json`: não aplicável antes de publicar.
-- Edição mobile: não aplicável, sem artefato remoto desta aula.
+- Publicação no Drive: concluída em 08/09/2026, após aprovação do usuário. PPTX na pasta Prontas para apresentar.
+- `publicacao.json`: atualizado, estado publicado, origem Git `be2771eed5649bbdb3470ed1ef4607c6894586dd`. Leitura remota confirmou nome, formato, pasta, tamanho, 12 slides e conteúdo com notas.
+- Edição mobile: nenhuma pendente. Artefato remoto preservado como PPTX.
 - Fontes oficiais: briefing, roteiro, gerar-pptx.js, package.json e assets. Calendário atualizado para registrar a criação.
 
 ## Pendências e correções
