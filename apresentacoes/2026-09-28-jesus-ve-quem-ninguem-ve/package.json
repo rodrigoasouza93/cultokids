@@ -1,0 +1,11 @@
+{
+  "name": "2026-09-28-jesus-ve-quem-ninguem-ve",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node gerar-pptx.js"
+  },
+  "dependencies": {
+    "@oai/artifact-tool": "2.8.59"
+  }
+}

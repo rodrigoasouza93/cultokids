@@ -1,0 +1,14 @@
+{
+  "ferramenta": "imagegen integrada",
+  "data": "2026-09-10",
+  "estilo": "ilustração infantil bíblica, formas grandes, cores alegres, sem texto",
+  "assets": [
+    {"arquivo": "01-capa.png", "prompt": "Bartimeu sentado respeitosamente à beira do caminho em Jericó, ouvindo uma multidão passar, composição horizontal."},
+    {"arquivo": "02-bartimeu-ouve.png", "prompt": "Bartimeu ouve que Jesus está passando e chama com esperança, estrada de Jericó, composição horizontal."},
+    {"arquivo": "03-multidao.png", "prompt": "Multidão tenta silenciar Bartimeu sem agressão, cena segura e acolhedora para crianças."},
+    {"arquivo": "04-jesus-para.png", "prompt": "Jesus para no meio da multidão e se volta para Bartimeu com a mão aberta, cena acolhedora."},
+    {"arquivo": "05-jesus-chama.png", "prompt": "Jesus pergunta a Bartimeu o que ele deseja, ambos se tratam com respeito, composição horizontal."},
+    {"arquivo": "06-bartimeu-ve.png", "prompt": "Bartimeu segue Jesus com alegria e dignidade depois de começar a enxergar, sem imagens médicas."},
+    {"arquivo": "07-eu-vejo-voce.png", "prompt": "Crianças praticam inclusão em uma sala, incluindo uma criança com bengala branca, sem pena ou estereótipos."}
+  ]
+}
