@@ -1,0 +1,11 @@
+{
+  "name": "2026-10-05-para-jesus-nao-existe-impossivel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node gerar-pptx.js"
+  },
+  "dependencies": {
+    "@oai/artifact-tool": "2.8.59"
+  }
+}
