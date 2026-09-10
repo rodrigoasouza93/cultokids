@@ -35,5 +35,5 @@
 
 - Sete imagens novas via imagegen integrada, com prompts e origem em assets/gerados/2026-10-05-para-jesus-nao-existe-impossivel/prompts.json.
 - Assets existentes: barco, cinco pães e dois peixes, crianças cuidando e Vovó Doçura aprovada. Caminhos em roteiro.md.
-- Publicação: pendente até o upload validado no Drive; não havia artefato remoto anterior nem edição mobile a reconciliar.
+- Publicação: concluída em 10/09/2026 na pasta “Prontas para apresentar (PPTX e PDF)”; vínculo e verificação em `publicacao.json`. Não havia artefato remoto anterior nem edição mobile a reconciliar.
 - Pendências críticas: nenhuma. Pendências menores: nenhuma que impeça o uso local.

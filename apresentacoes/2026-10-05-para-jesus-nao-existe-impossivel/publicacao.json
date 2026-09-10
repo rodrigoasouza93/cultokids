@@ -1,0 +1,24 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-10-05-para-jesus-nao-existe-impossivel",
+    "data": "2026-10-05",
+    "titulo": "Para Jesus não existe impossível"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "culto-kids-2026-10-05-para-jesus-nao-existe-impossivel.pptx"
+  },
+  "publicacao_drive": {
+    "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+    "arquivo_id": "1IXrABi4CYZQ9-6CVnG1lDD59XaSIaC4D",
+    "url": "https://docs.google.com/presentation/d/1IXrABi4CYZQ9-6CVnG1lDD59XaSIaC4D/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true",
+    "formato": "pptx",
+    "publicado_em": "2026-09-10T14:32:34.072Z",
+    "versao_git": "178560b039e4582dca6eabde5c1823c53941ed47"
+  },
+  "estado": "publicado",
+  "observacoes": "PPTX corrigido de 28/09 para a data vigente de 05/10/2026. Mural atualizado para incluir tempestade, multiplicação, Bartimeu e Lázaro. Leitura remota confirmou título, formato PPTX, pasta, tamanho de 37.297.379 bytes e 13 slides. SHA-256 local do artefato publicado: 298b053375cc99d6569a59ab2b2bedc6b2470e319eac9c034c2efe46b7567d3e. Sem edição mobile pendente."
+}
