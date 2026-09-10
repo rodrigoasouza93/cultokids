@@ -1,0 +1,24 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-09-28-jesus-ve-quem-ninguem-ve",
+    "data": "2026-09-28",
+    "titulo": "Jesus vê quem ninguém vê"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "culto-kids-2026-09-28-jesus-ve-quem-ninguem-ve.pptx"
+  },
+  "publicacao_drive": {
+    "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+    "arquivo_id": "1uccot2Gm6h6yj6K7RXht9j_SKCODgizW",
+    "url": "https://docs.google.com/presentation/d/1uccot2Gm6h6yj6K7RXht9j_SKCODgizW/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true",
+    "formato": "pptx",
+    "publicado_em": "2026-09-10T14:56:31.563Z",
+    "versao_git": "5c2dc6189c8b7ed8690017b1ba3777cd3e07bfa4"
+  },
+  "estado": "publicado",
+  "observacoes": "PPTX validado localmente com 12 slides, renderização completa e QA visual concluído. Leitura remota confirmou título, formato PPTX, pasta, tamanho de 32.122.267 bytes e 12 slides. SHA-256 local do artefato publicado: 1ecf1aefa15086895ca47f23ff883e24b69f1461d472173bc62d1d98f8f67b6a. Sem edição mobile pendente."
+}

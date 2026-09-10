@@ -27,13 +27,13 @@
 
 ## Publicação
 
-- Ainda não publicada no Drive.
-- publicacao.json será criado somente após a validação local e eventual autorização de publicação.
+- Publicada em 10/09/2026 na pasta “Prontas para apresentar (PPTX e PDF)”.
+- Vínculo remoto e commit de origem registrados em publicacao.json.
 
 ## Pendências
 
 - Nenhuma pendência crítica.
-- Publicação no Drive permanece pendente.
+- Nenhuma edição mobile pendente.
 
 ## Evidências
 
