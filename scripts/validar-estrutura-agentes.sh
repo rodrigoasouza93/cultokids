@@ -43,7 +43,7 @@ for skill in "${project_skills[@]}"; do
     exit 1
   fi
 
-  if ! grep -q "^name: $skill$" "$skill_file"; then
+  if ! grep -q "^name: $skill\$" <(tr -d '\r' < "$skill_file"); then
     echo "Nome inconsistente em: $skill_file" >&2
     exit 1
   fi
@@ -62,8 +62,36 @@ for skill in "${external_skills[@]}"; do
     exit 1
   fi
 
-  if ! grep -q "^name: $skill$" "$skill_file"; then
+  if ! grep -q "^name: $skill\$" <(tr -d '\r' < "$skill_file"); then
     echo "Nome inconsistente em: $skill_file" >&2
+    exit 1
+  fi
+done
+
+if [[ ! -f "$ROOT_DIR/CLAUDE.md" ]]; then
+  echo "Arquivo obrigatório ausente: CLAUDE.md" >&2
+  exit 1
+fi
+
+claude_mirrored_skills=(
+  "criar-apresentacao-culto-kids"
+  "revisar-apresentacao-culto-kids"
+  "publicar-apresentacao-culto-kids"
+  "presentation-design"
+  "baoyu-slide-deck"
+  "canvas-design"
+)
+
+for skill in "${claude_mirrored_skills[@]}"; do
+  mirror_file="$ROOT_DIR/.claude/skills/$skill/SKILL.md"
+
+  if [[ ! -f "$mirror_file" ]]; then
+    echo "Espelho ausente em .claude/skills: $skill" >&2
+    exit 1
+  fi
+
+  if ! grep -q "^name: $skill\$" <(tr -d '\r' < "$mirror_file"); then
+    echo "Nome inconsistente no espelho: $mirror_file" >&2
     exit 1
   fi
 done

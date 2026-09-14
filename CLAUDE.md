@@ -1,0 +1,94 @@
+# Claude no projeto Culto Kids
+
+Este arquivo é a porta de entrada para o Claude (Claude Code, Claude no app,
+Cowork) neste repositório. É o equivalente a `AGENTS.md`, usado por outros
+agentes (Codex e afins) — as regras e a arquitetura são as mesmas; aqui só
+ficam o roteamento e as notas de como executar cada etapa com as
+ferramentas do Claude.
+
+## Ordem de trabalho
+
+1. Respeitar primeiro as instruções de sistema, do usuário e do ambiente.
+2. Ler `.agents/rules/project.md` em qualquer tarefa neste repositório.
+3. Carregar somente as regras e skills relacionadas à tarefa atual, usando a
+   ferramenta `Skill` para disparar as skills locais listadas abaixo.
+4. Preservar alterações existentes que não pertençam à tarefa.
+5. Validar o resultado antes de considerá-lo concluído (renderizar e revisar
+   slides sempre que a tarefa envolver uma apresentação).
+
+## Roteamento de regras
+
+As regras são as mesmas de `AGENTS.md` — não foram duplicadas:
+
+| Tarefa | Leitura obrigatória |
+| --- | --- |
+| Qualquer alteração no repositório | `.agents/rules/project.md` |
+| Criar, editar ou revisar conteúdo infantil | `.agents/rules/content-and-safety.md` |
+| Criar, editar ou revisar slides | `.agents/rules/slides.md`, `docs/especificacoes-apresentacoes.md` e `docs/fluxo-desenvolvimento-apresentacoes.md` |
+| Publicar, compartilhar ou reconciliar edição mobile | `.agents/rules/publication.md` e `docs/operacao-remota-e-drive.md` |
+
+Use `referencias/` somente para consulta. Nunca altere os originais. Use os
+assets aprovados em `assets/`, especialmente `assets/personagens/vovo-docura.png`
+quando a aula pedir a personagem.
+
+## Skills locais (via ferramenta `Skill`)
+
+As skills reais vivem em `.agents/skills/`; `.claude/skills/` guarda apenas um
+espelho fino (mesmo `name`/`description`, para a descoberta funcionar) que
+aponta de volta para o `SKILL.md` canônico e registra as diferenças de
+execução para o Claude. Leia sempre o `SKILL.md` canônico completo antes de
+agir — o espelho existe só para o Claude encontrar a skill certa.
+
+- `criar-apresentacao-culto-kids`: criar ou alterar roteiro, assets, gerador e PPTX.
+- `revisar-apresentacao-culto-kids`: executar QA visual, pedagógico, textual e bíblico.
+- `publicar-apresentacao-culto-kids`: publicar no Drive, manter `publicacao.json` e reconciliar edições mobile.
+- `presentation-design`: planejar hierarquia, composição, narrativa e carga cognitiva antes de gerar os slides.
+- `baoyu-slide-deck`: explorar direção visual, estilos e prompts; não usar seus slides rasterizados como PPTX final editável.
+- `canvas-design`: criar conceitos de direção de arte e assets estáticos; não substituir o gerador oficial da apresentação.
+
+`find-skills` (em `.agents/skills/find-skills/`) não tem espelho: é um
+instalador de skills do ecossistema OpenAI/Codex. No Claude, use as
+ferramentas nativas de descoberta de skills da sessão para o mesmo fim.
+
+## Equivalências de ferramentas para o Claude
+
+O procedimento canônico das skills foi escrito pensando em ferramentas
+globais do Codex que o Claude não tem. Use estas equivalências sempre que o
+`SKILL.md` canônico citar:
+
+- **skill global `presentations`** (gerar, editar, renderizar e inspecionar o
+  PPTX): gere com `node gerar-pptx.js` dentro da pasta da apresentação (usa
+  `pptxgenjs`); para renderizar e inspecionar cada slide, converta com o
+  LibreOffice —
+  `soffice --headless --convert-to png --outdir <pasta-saida> <arquivo.pptx>`
+  (ou `--convert-to pdf` e revisar página a página) — e leia as imagens
+  geradas com a ferramenta de leitura de arquivos.
+- **skill `imagegen`** (gerar um asset que falte): use a ferramenta de
+  geração de imagem disponível nesta sessão do Claude, se houver; sem uma
+  ferramenta assim, avise o usuário e prefira reaproveitar um asset já
+  aprovado em `assets/` ou pedir a imagem a ele.
+- **skill `pdf`**: equivale à skill `anthropic-skills:pdf` desta sessão —
+  dispare-a normalmente pela ferramenta `Skill` quando o entregável for ou
+  envolver um PDF.
+- **conectores de Google Drive / Google Slides** (publicação): o Claude não
+  traz um conector do Drive por padrão. Procure um conector adequado no
+  registro de MCP da sessão (ferramenta de busca de conectores) antes de
+  publicar; se nenhum estiver disponível, avise o usuário e peça para
+  conectar um, em vez de simular a publicação.
+
+## Manter isso em dia
+
+Ao criar ou alterar uma skill em `.agents/skills/`, atualize também o
+espelho correspondente em `.claude/skills/<nome>/SKILL.md` (mesmo
+`name`/`description`) — veja `docs/arquitetura-de-agentes.md`. Rode
+`scripts/validar-estrutura-agentes.sh` depois: ele confere os dois lados.
+
+## Regras essenciais
+
+- Público: crianças de 4 a 13 anos.
+- Idioma final: português do Brasil (`pt-BR`) com ortografia oficial.
+- Apresentações: widescreen 16:9, fonte visível mínima de 24 pt, texto principal branco e alto contraste.
+- Conteúdo: linguagem simples, respeitosa, segura e biblicamente fiel.
+- Fonte oficial durante a edição: `roteiro.md`, `gerar-pptx.js` e assets locais; após a publicação, o manifesto e o pacote de fontes no Drive preservam a rastreabilidade, enquanto PPTX e Google Slides permanecem como artefatos publicados.
+- Uma apresentação só está pronta após renderização e QA visual de todos os slides.
+- Uma publicação no Drive exige `publicacao.json` atualizado e sem edição mobile pendente não reconciliada.

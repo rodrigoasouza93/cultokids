@@ -2,6 +2,8 @@
 
 Este arquivo é a porta de entrada para agentes de IA. As políticas detalhadas ficam em `.agents/rules/` e os procedimentos reutilizáveis em `.agents/skills/`.
 
+> Se o agente for o Claude (Claude Code, Claude no app, Cowork), use também `CLAUDE.md` — porta de entrada equivalente, com as mesmas regras e um espelho das skills em `.claude/skills/` já com notas de execução para as ferramentas do Claude.
+
 ## Ordem de trabalho
 
 1. Respeitar primeiro as instruções de sistema, do usuário e do ambiente.

@@ -11,6 +11,8 @@ Para os proximos testes, o fundo padrao dos slides deve ser azul estilo tela do 
 - `docs/`: especificacoes, guias editoriais e analises de modelos.
 - `.agents/rules/`: políticas canônicas que orientam os agentes por assunto.
 - `.agents/skills/`: fluxos reutilizáveis para criar, revisar e publicar apresentações.
+- `CLAUDE.md`: porta de entrada equivalente ao `AGENTS.md`, lida automaticamente pelo Claude (Claude Code, Cowork), com notas de como executar as skills com as ferramentas do Claude.
+- `.claude/skills/`: espelhos finos das skills de `.agents/skills/` para o Claude descobrir e disparar as mesmas skills.
 - `regras/`: ponte de compatibilidade para referências antigas.
 - `templates/`: modelos de briefing, QA e roteiros para novas apresentacoes.
 - `assets/`: imagens aprovadas para uso nas aulas.
