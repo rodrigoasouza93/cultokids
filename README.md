@@ -18,6 +18,10 @@ Para os proximos testes, o fundo padrao dos slides deve ser azul estilo tela do 
 
 Consulte `docs/arquitetura-de-agentes.md` para entender como `AGENTS.md`, rules, skills, documentação e templates se relacionam.
 
+## Calendário de aulas
+
+- [Os milagres de Jesus — setembro e outubro de 2026](docs/calendario-aulas-2026-09-10.md): datas remapeadas após o cancelamento da aula de 07/09; sequência de 14/09 a 05/10.
+
 ## Referencias iniciais
 
 - Apresentacao modelo: `referencias/apresentacoes/01-historia-da-biblia.pptx`

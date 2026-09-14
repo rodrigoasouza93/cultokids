@@ -19,6 +19,9 @@ Use este modelo antes de considerar uma apresentacao pronta.
 - Outros versiculos usados:
 - Fonte dos versiculos:
 - Conferencia biblica concluida?
+- Os versículos são curtos e compreensíveis para as crianças?
+- Trechos e adaptações estão identificados conforme as [regras de conteúdo](../.agents/rules/content-and-safety.md#versículos-curtos-e-linguagem-simples)?
+- A passagem original, a tradução e o texto apresentado estão registrados no roteiro, com o sentido bíblico preservado?
 - Observacoes:
 
 ## Legibilidade

@@ -13,6 +13,7 @@
 - Manter versículos e referências bíblicas com 24 pt ou mais.
 - Usar no máximo uma ideia principal por slide.
 - Incluir referência bíblica completa quando houver versículo.
+- Aplicar a orientação de versículos curtos e adaptações infantis de [conteúdo e segurança](content-and-safety.md#versículos-curtos-e-linguagem-simples).
 - Usar cores alegres e imagens relevantes em todos ou quase todos os slides.
 - Manter o PPTX final editável, com texto e elementos principais como objetos editáveis.
 - Renderizar e revisar todos os slides antes de considerar a apresentação pronta.
