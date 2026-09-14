@@ -16,7 +16,7 @@
 
 ## Integridade das apresentações
 
-- Tratar `roteiro.md`, `gerar-pptx.js` e assets versionados como fonte oficial de cada apresentação.
+- Tratar `roteiro.md`, `gerar-pptx.js` e assets locais como fonte oficial durante o desenvolvimento. Após a publicação e o arquivamento dos artefatos pesados, usar `publicacao.json` e o pacote de fontes registrado no Drive para restaurar a fonte quando necessário.
 - Tratar PPTX, PDF e Google Slides como artefatos derivados ou publicados.
 - Fazer a mudança na fonte oficial antes de regenerar um artefato.
 - Não substituir arquivos ou alterações do usuário fora do escopo da tarefa.

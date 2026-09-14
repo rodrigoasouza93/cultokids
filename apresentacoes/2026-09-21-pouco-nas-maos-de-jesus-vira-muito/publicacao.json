@@ -9,7 +9,14 @@
     "tipo": "repositorio",
     "roteiro": "roteiro.md",
     "gerador": "gerar-pptx.js",
-    "artefato": "culto-kids-2026-09-21-pouco-nas-maos-de-jesus-vira-muito.pptx"
+    "artefato": "culto-kids-2026-09-21-pouco-nas-maos-de-jesus-vira-muito.pptx",
+    "assets_estado": "arquivados-fora-do-repositorio",
+    "pacote_fontes": {
+      "nome": "culto-kids-2026-09-21-pouco-nas-maos-de-jesus-vira-muito-fontes.zip",
+      "formato": "zip",
+      "arquivo_id": "1aWZnWUbDVsdK1vbfpGvzTlfGtC1rtuoF",
+      "sha256": "d550ceba1ab2efe37a2462bc2ce57d94512e3e26fafad05eb3d8ffaa7305d6f9"
+    }
   },
   "publicacao_drive": {
     "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
@@ -20,5 +27,86 @@
     "versao_git": "be2771eed5649bbdb3470ed1ef4607c6894586dd"
   },
   "estado": "publicado",
-  "observacoes": "Publicação autorizada após aprovação do usuário. PPTX enviado à pasta Prontas para apresentar. Leitura remota confirmou título, formato PPTX, pasta, tamanho de 28.025.994 bytes, 12 slides, data de 21/09/2026, adaptação de João 6:9, atividade Minha cestinha e notas do professor. Commit de origem contém roteiro, gerador, PPTX aprovado e assets. SHA-256 local do artefato enviado: 3c406ea1817a5bda791118aae800171896f7def77a5e362d7e0a1bc19a8b0dd9. Sem edição mobile pendente."
+  "observacoes": "Publicação autorizada após aprovação do usuário. PPTX enviado à pasta Prontas para apresentar. Leitura remota confirmou título, formato PPTX, pasta, tamanho de 28.025.994 bytes, 12 slides, data de 21/09/2026, adaptação de João 6:9, atividade Minha cestinha e notas do professor. Commit de origem contém roteiro, gerador, PPTX aprovado e assets. SHA-256 local do artefato enviado: 3c406ea1817a5bda791118aae800171896f7def77a5e362d7e0a1bc19a8b0dd9. Sem edição mobile pendente.",
+  "artefato_local": {
+    "estado": "removido-apos-publicacao",
+    "nome": "culto-kids-2026-09-21-pouco-nas-maos-de-jesus-vira-muito.pptx",
+    "tamanho_bytes": 28025994,
+    "sha256": "3c406ea1817a5bda791118aae800171896f7def77a5e362d7e0a1bc19a8b0dd9"
+  },
+  "limpeza_artefatos": {
+    "realizada_em": "2026-09-14T19:04:21.140Z",
+    "assets_removidos": [
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/01-capa-v2.png",
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/01-capa-v3.png",
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/01-capa.png",
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/03-multidao.png",
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/04-menino.png",
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/05-agradeceu.png",
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/06-todos-comeram.png",
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/07-doze-cestos.png",
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/08-minha-cestinha-v2.png",
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/08-minha-cestinha.png"
+    ],
+    "assets_retidos": [
+      {
+        "arquivo": "assets/gerados/2026-07-27-cuidando-do-irmao-v2/05-criancas-cuidam.png",
+        "referencias": [
+          "apresentacoes/2026-07-27-cuidando-do-irmao-v2/gerar-pptx.js",
+          "apresentacoes/2026-10-05-para-jesus-nao-existe-impossivel/gerar-pptx.js",
+          "apresentacoes/2026-10-05-para-jesus-nao-existe-impossivel/roteiro.md"
+        ]
+      },
+      {
+        "arquivo": "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/02-cinco-paes.png",
+        "referencias": [
+          "apresentacoes/2026-10-05-para-jesus-nao-existe-impossivel/gerar-pptx.js",
+          "apresentacoes/2026-10-05-para-jesus-nao-existe-impossivel/roteiro.md"
+        ]
+      },
+      {
+        "arquivo": "assets/personagens/vovo-docura.png",
+        "referencias": [
+          "AGENTS.md",
+          "README.md",
+          "apresentacoes/2026-06-29-jogando-limpo/gerar-pptx.js",
+          "apresentacoes/2026-06-29-jogando-limpo/qa.md",
+          "apresentacoes/2026-07-06-amigos-leais/gerar-pptx.js",
+          "apresentacoes/2026-07-06-amigos-leais/qa.md",
+          "apresentacoes/2026-07-06-amigos-leais/roteiro.md",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/gerar-pptx.js",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/qa.md",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/roteiro.md",
+          "apresentacoes/2026-07-20-amigos-de-fe/gerar-pptx.js",
+          "apresentacoes/2026-07-20-amigos-de-fe/qa.md",
+          "apresentacoes/2026-07-20-amigos-de-fe/roteiro.md",
+          "apresentacoes/2026-07-20-amigos-de-fe-v2/gerar-pptx.js",
+          "apresentacoes/2026-07-20-amigos-de-fe-v2/qa.md",
+          "apresentacoes/2026-07-20-amigos-de-fe-v2/roteiro.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/gerar-pptx.js",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/qa.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/roteiro.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao-v2/qa.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao-v2/roteiro.md",
+          "apresentacoes/2026-08-24-jesus-cuida-de-mim/gerar-pptx.js",
+          "apresentacoes/2026-08-24-jesus-cuida-de-mim/qa.md",
+          "apresentacoes/2026-08-24-jesus-cuida-de-mim/roteiro.md",
+          "apresentacoes/2026-08-31-a-ovelha-perdida/gerar-pptx.js",
+          "apresentacoes/2026-08-31-a-ovelha-perdida/qa.md",
+          "apresentacoes/2026-08-31-a-ovelha-perdida/roteiro.md",
+          "apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/gerar-pptx.js",
+          "apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/qa.md",
+          "apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/roteiro.md",
+          "apresentacoes/2026-09-28-jesus-ve-quem-ninguem-ve/gerar-pptx.js",
+          "apresentacoes/2026-09-28-jesus-ve-quem-ninguem-ve/qa.md",
+          "apresentacoes/2026-09-28-jesus-ve-quem-ninguem-ve/roteiro.md",
+          "apresentacoes/2026-10-05-para-jesus-nao-existe-impossivel/gerar-pptx.js",
+          "apresentacoes/2026-10-05-para-jesus-nao-existe-impossivel/roteiro.md",
+          "docs/especificacoes-apresentacoes.md"
+        ]
+      }
+    ],
+    "artefato_removido": true,
+    "referencias_externas_pptx": []
+  }
 }

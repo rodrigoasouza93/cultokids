@@ -9,7 +9,14 @@
     "tipo": "repositorio",
     "roteiro": "roteiro.md",
     "gerador": "gerar-pptx.js",
-    "artefato": "culto-kids-AAAA-MM-DD-titulo-da-aula.pptx"
+    "artefato": "culto-kids-AAAA-MM-DD-titulo-da-aula.pptx",
+    "assets_estado": "presentes-durante-desenvolvimento",
+    "pacote_fontes": {
+      "nome": "",
+      "formato": "zip",
+      "arquivo_id": "",
+      "sha256": ""
+    }
   },
   "publicacao_drive": {
     "pasta_id": "1SWf0gtLBg7CgS0hJ2XX0BhUjRCZyFWUo",
@@ -18,6 +25,12 @@
     "formato": "pptx",
     "publicado_em": "",
     "versao_git": ""
+  },
+  "artefato_local": {
+    "estado": "presente",
+    "nome": "culto-kids-AAAA-MM-DD-titulo-da-aula.pptx",
+    "tamanho_bytes": 0,
+    "sha256": ""
   },
   "estado": "rascunho",
   "observacoes": "Preencha o arquivo_id e a url somente depois de publicar no Google Drive."

@@ -51,14 +51,16 @@ Resumo:
 1. Preencher o briefing.
 2. Criar roteiro e plano de slides.
 3. Gerar PPTX editavel com o fluxo principal de apresentacoes.
-4. Usar assets aprovados ou gerar novos assets em `assets/gerados/`.
+4. Usar assets aprovados ou gerar novos assets em `assets/gerados/` durante a edição.
 5. Renderizar todos os slides e fazer QA visual.
 6. Registrar fontes, assets usados e pendencias.
 7. Importar para Google Slides na pasta oficial do Drive apenas quando houver necessidade de colaboracao ou entrega nesse formato.
 
+Depois da publicação verificada, use `scripts/gerenciar-artefatos-apresentacao.mjs` para preparar o pacote de fontes e limpar do checkout os PNGs e o PPTX que já estão incorporados ou publicados no Drive. O pacote `.zip` deve ser enviado ao Drive antes da limpeza para permitir restauração futura.
+
 ## Trabalho pelo telefone e publicacao
 
-O GitHub e a fonte oficial das apresentacoes; o Google Drive e o ponto de acesso e colaboracao pelo telefone. Cada apresentacao nova deve incluir um `publicacao.json`, baseado em `templates/publicacao.json`, que registra a versao publicada no Drive e seu commit de origem.
+O GitHub mantém roteiro, gerador e rastreabilidade das apresentações; o Google Drive guarda os artefatos publicados e, após a limpeza, o pacote de fontes para restauração. Cada apresentacao nova deve incluir um `publicacao.json`, baseado em `templates/publicacao.json`, que registra a versao publicada no Drive e seu commit de origem.
 
 Leia `docs/operacao-remota-e-drive.md` antes de publicar, editar pelo Google Slides ou reconciliar uma alteracao feita no celular.
 

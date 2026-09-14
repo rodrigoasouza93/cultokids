@@ -9,7 +9,14 @@
     "tipo": "repositorio",
     "roteiro": "roteiro.md",
     "gerador": "gerar-pptx.js",
-    "artefato": "culto-kids-2026-10-05-para-jesus-nao-existe-impossivel.pptx"
+    "artefato": "culto-kids-2026-10-05-para-jesus-nao-existe-impossivel.pptx",
+    "assets_estado": "arquivados-fora-do-repositorio",
+    "pacote_fontes": {
+      "nome": "culto-kids-2026-10-05-para-jesus-nao-existe-impossivel-fontes.zip",
+      "formato": "zip",
+      "arquivo_id": "1JVwrxcQdJvyPkt0MkomMc6G_j9ltBpwr",
+      "sha256": "2b48a37857c546b76a0dcc7b40b4b4a72fbbdd66c6bc06dde4696a4d3310042a"
+    }
   },
   "publicacao_drive": {
     "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
@@ -20,5 +27,84 @@
     "versao_git": "178560b039e4582dca6eabde5c1823c53941ed47"
   },
   "estado": "publicado",
-  "observacoes": "PPTX corrigido de 28/09 para a data vigente de 05/10/2026. Mural atualizado para incluir tempestade, multiplicação, Bartimeu e Lázaro. Leitura remota confirmou título, formato PPTX, pasta, tamanho de 37.297.379 bytes e 13 slides. SHA-256 local do artefato publicado: 298b053375cc99d6569a59ab2b2bedc6b2470e319eac9c034c2efe46b7567d3e. Sem edição mobile pendente."
+  "observacoes": "PPTX corrigido de 28/09 para a data vigente de 05/10/2026. Mural atualizado para incluir tempestade, multiplicação, Bartimeu e Lázaro. Leitura remota confirmou título, formato PPTX, pasta, tamanho de 37.297.379 bytes e 13 slides. SHA-256 local do artefato publicado: 298b053375cc99d6569a59ab2b2bedc6b2470e319eac9c034c2efe46b7567d3e. Sem edição mobile pendente.",
+  "artefato_local": {
+    "estado": "removido-apos-publicacao",
+    "nome": "culto-kids-2026-10-05-para-jesus-nao-existe-impossivel.pptx",
+    "tamanho_bytes": 37297379,
+    "sha256": "298b053375cc99d6569a59ab2b2bedc6b2470e319eac9c034c2efe46b7567d3e"
+  },
+  "limpeza_artefatos": {
+    "realizada_em": "2026-09-14T19:05:25.099Z",
+    "assets_removidos": [
+      "assets/gerados/2026-09-14-jesus-manda-ate-na-tempestade/03-barco.png",
+      "assets/gerados/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/02-cinco-paes.png",
+      "assets/gerados/2026-10-05-para-jesus-nao-existe-impossivel/01-capa.png",
+      "assets/gerados/2026-10-05-para-jesus-nao-existe-impossivel/02-amigos.png",
+      "assets/gerados/2026-10-05-para-jesus-nao-existe-impossivel/03-tristeza.png",
+      "assets/gerados/2026-10-05-para-jesus-nao-existe-impossivel/04-marta.png",
+      "assets/gerados/2026-10-05-para-jesus-nao-existe-impossivel/05-chorou.png",
+      "assets/gerados/2026-10-05-para-jesus-nao-existe-impossivel/06-pedra.png",
+      "assets/gerados/2026-10-05-para-jesus-nao-existe-impossivel/07-lazaro.png"
+    ],
+    "assets_retidos": [
+      {
+        "arquivo": "assets/gerados/2026-07-27-cuidando-do-irmao-v2/05-criancas-cuidam.png",
+        "referencias": [
+          "apresentacoes/2026-07-27-cuidando-do-irmao-v2/gerar-pptx.js",
+          "apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/gerar-pptx.js",
+          "apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/roteiro.md"
+        ]
+      },
+      {
+        "arquivo": "assets/gerados/2026-07-27-cuidando-do-irmao-v2/06-binoculo-cuidado.png",
+        "referencias": [
+          "apresentacoes/2026-07-27-cuidando-do-irmao-v2/gerar-pptx.js"
+        ]
+      },
+      {
+        "arquivo": "assets/personagens/vovo-docura.png",
+        "referencias": [
+          "AGENTS.md",
+          "README.md",
+          "apresentacoes/2026-06-29-jogando-limpo/gerar-pptx.js",
+          "apresentacoes/2026-06-29-jogando-limpo/qa.md",
+          "apresentacoes/2026-07-06-amigos-leais/gerar-pptx.js",
+          "apresentacoes/2026-07-06-amigos-leais/qa.md",
+          "apresentacoes/2026-07-06-amigos-leais/roteiro.md",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/gerar-pptx.js",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/qa.md",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/roteiro.md",
+          "apresentacoes/2026-07-20-amigos-de-fe/gerar-pptx.js",
+          "apresentacoes/2026-07-20-amigos-de-fe/qa.md",
+          "apresentacoes/2026-07-20-amigos-de-fe/roteiro.md",
+          "apresentacoes/2026-07-20-amigos-de-fe-v2/gerar-pptx.js",
+          "apresentacoes/2026-07-20-amigos-de-fe-v2/qa.md",
+          "apresentacoes/2026-07-20-amigos-de-fe-v2/roteiro.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/gerar-pptx.js",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/qa.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/roteiro.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao-v2/qa.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao-v2/roteiro.md",
+          "apresentacoes/2026-08-24-jesus-cuida-de-mim/gerar-pptx.js",
+          "apresentacoes/2026-08-24-jesus-cuida-de-mim/qa.md",
+          "apresentacoes/2026-08-24-jesus-cuida-de-mim/roteiro.md",
+          "apresentacoes/2026-08-31-a-ovelha-perdida/gerar-pptx.js",
+          "apresentacoes/2026-08-31-a-ovelha-perdida/qa.md",
+          "apresentacoes/2026-08-31-a-ovelha-perdida/roteiro.md",
+          "apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/gerar-pptx.js",
+          "apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/qa.md",
+          "apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/roteiro.md",
+          "apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/gerar-pptx.js",
+          "apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/roteiro.md",
+          "apresentacoes/2026-09-28-jesus-ve-quem-ninguem-ve/gerar-pptx.js",
+          "apresentacoes/2026-09-28-jesus-ve-quem-ninguem-ve/qa.md",
+          "apresentacoes/2026-09-28-jesus-ve-quem-ninguem-ve/roteiro.md",
+          "docs/especificacoes-apresentacoes.md"
+        ]
+      }
+    ],
+    "artefato_removido": true,
+    "referencias_externas_pptx": []
+  }
 }

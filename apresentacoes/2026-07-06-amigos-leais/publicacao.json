@@ -8,7 +8,14 @@
     "tipo": "repositorio",
     "roteiro": "roteiro.md",
     "gerador": "gerar-pptx.js",
-    "artefato": "culto-kids-2026-07-06-amigos-leais.pptx"
+    "artefato": "culto-kids-2026-07-06-amigos-leais.pptx",
+    "assets_estado": "preservados-por-dependencia",
+    "pacote_fontes": {
+      "nome": "culto-kids-2026-07-06-amigos-leais-fontes.zip",
+      "formato": "zip",
+      "arquivo_id": "1wfq2v59Hcz4FgOkoXqeBBWEAv7dTUPet",
+      "sha256": "f34faa0b3918bc5cb00be7857aad37b00244bbbd0696df46cbcaa38d1be3ad85"
+    }
   },
   "publicacao_drive": {
     "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
@@ -19,5 +26,74 @@
     "versao_git": "ef146f4"
   },
   "estado": "publicado",
-  "observacoes": "PPTX revisado a partir do roteiro e do gerador oficiais em 03/07/2026, com capa limpa, sem Bíblia no primeiro slide, sem formas ambíguas e com teste de overflow aprovado. Versão publicada originada no commit ef146f4."
+  "observacoes": "PPTX revisado a partir do roteiro e do gerador oficiais em 03/07/2026, com capa limpa, sem Bíblia no primeiro slide, sem formas ambíguas e com teste de overflow aprovado. Versão publicada originada no commit ef146f4.",
+  "artefato_local": {
+    "estado": "removido-apos-publicacao",
+    "nome": "culto-kids-2026-07-06-amigos-leais.pptx",
+    "tamanho_bytes": 3183491,
+    "sha256": "7fed68934192eab6ae7aa7b03275cda298ad228cbddef92d58602b9cb9fd4d46"
+  },
+  "limpeza_artefatos": {
+    "realizada_em": "2026-09-14T19:01:15.642Z",
+    "assets_removidos": [],
+    "assets_retidos": [
+      {
+        "arquivo": "assets/personagens/vovo-docura-slide.png",
+        "referencias": [
+          "apresentacoes/2026-06-08-deus-me-deu-um-proposito/gerar-pptx.js",
+          "apresentacoes/2026-06-15-o-tecnico-do-time/gerar-pptx.js",
+          "apresentacoes/2026-06-29-jogando-limpo/gerar-pptx.js",
+          "apresentacoes/2026-06-29-jogando-limpo/qa.md",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/gerar-pptx.js",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/qa.md",
+          "apresentacoes/2026-07-20-amigos-de-fe/gerar-pptx.js",
+          "apresentacoes/2026-07-20-amigos-de-fe/qa.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/gerar-pptx.js",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/qa.md"
+        ]
+      },
+      {
+        "arquivo": "assets/personagens/vovo-docura.png",
+        "referencias": [
+          "AGENTS.md",
+          "README.md",
+          "apresentacoes/2026-06-29-jogando-limpo/gerar-pptx.js",
+          "apresentacoes/2026-06-29-jogando-limpo/qa.md",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/gerar-pptx.js",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/qa.md",
+          "apresentacoes/2026-07-13-amigas-e-companheiras/roteiro.md",
+          "apresentacoes/2026-07-20-amigos-de-fe/gerar-pptx.js",
+          "apresentacoes/2026-07-20-amigos-de-fe/qa.md",
+          "apresentacoes/2026-07-20-amigos-de-fe/roteiro.md",
+          "apresentacoes/2026-07-20-amigos-de-fe-v2/gerar-pptx.js",
+          "apresentacoes/2026-07-20-amigos-de-fe-v2/qa.md",
+          "apresentacoes/2026-07-20-amigos-de-fe-v2/roteiro.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/gerar-pptx.js",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/qa.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao/roteiro.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao-v2/qa.md",
+          "apresentacoes/2026-07-27-cuidando-do-irmao-v2/roteiro.md",
+          "apresentacoes/2026-08-24-jesus-cuida-de-mim/gerar-pptx.js",
+          "apresentacoes/2026-08-24-jesus-cuida-de-mim/qa.md",
+          "apresentacoes/2026-08-24-jesus-cuida-de-mim/roteiro.md",
+          "apresentacoes/2026-08-31-a-ovelha-perdida/gerar-pptx.js",
+          "apresentacoes/2026-08-31-a-ovelha-perdida/qa.md",
+          "apresentacoes/2026-08-31-a-ovelha-perdida/roteiro.md",
+          "apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/gerar-pptx.js",
+          "apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/qa.md",
+          "apresentacoes/2026-09-14-jesus-manda-ate-na-tempestade/roteiro.md",
+          "apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/gerar-pptx.js",
+          "apresentacoes/2026-09-21-pouco-nas-maos-de-jesus-vira-muito/roteiro.md",
+          "apresentacoes/2026-09-28-jesus-ve-quem-ninguem-ve/gerar-pptx.js",
+          "apresentacoes/2026-09-28-jesus-ve-quem-ninguem-ve/qa.md",
+          "apresentacoes/2026-09-28-jesus-ve-quem-ninguem-ve/roteiro.md",
+          "apresentacoes/2026-10-05-para-jesus-nao-existe-impossivel/gerar-pptx.js",
+          "apresentacoes/2026-10-05-para-jesus-nao-existe-impossivel/roteiro.md",
+          "docs/especificacoes-apresentacoes.md"
+        ]
+      }
+    ],
+    "artefato_removido": true,
+    "referencias_externas_pptx": []
+  }
 }

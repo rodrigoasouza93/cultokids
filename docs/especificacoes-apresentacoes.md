@@ -10,7 +10,7 @@ Antes de criar, editar ou revisar uma apresentacao, siga tambem `docs/fluxo-dese
 
 Quando houver publicacao no Google Drive, compartilhamento ou possibilidade de edicao pelo celular, siga tambem `docs/operacao-remota-e-drive.md`. O repositorio (`roteiro.md`, `gerar-pptx.js` e assets) e a fonte oficial; o PPTX e o Google Slides sao versoes publicadas.
 
-O entregavel padrao deve ser um PPTX editavel, com texto, formas, imagens e outros elementos mantidos como objetos editaveis sempre que possivel. A apresentacao deve ser renderizada e revisada visualmente antes de ser considerada pronta.
+O entregavel padrao deve ser um PPTX editavel, com texto, formas, imagens e outros elementos mantidos como objetos editaveis sempre que possivel. A apresentacao deve ser renderizada e revisada visualmente antes de ser considerada pronta. Depois da publicação verificada, o PPTX e os assets visuais podem ser arquivados fora do checkout, desde que o pacote de fontes e seu hash estejam registrados em `publicacao.json`.
 
 ## Analise da apresentacao modelo
 

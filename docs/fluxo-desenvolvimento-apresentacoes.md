@@ -110,9 +110,11 @@ Cada pasta em `apresentacoes/<data-slug>/` deve ter:
 - arquivo `.pptx` final.
 - registro de QA, preferencialmente em `qa.md` usando `templates/qa-apresentacao.md` ou secao equivalente no `roteiro.md`.
 
-Quando houver assets gerados, a pasta correspondente em `assets/gerados/` deve ter nomes claros e reutilizaveis.
+Quando houver assets gerados, a pasta correspondente em `assets/gerados/` deve ter nomes claros e reutilizaveis durante a edição. Antes de remover esses arquivos do checkout, crie o pacote de fontes com `scripts/gerenciar-artefatos-apresentacao.mjs preparar` e envie-o ao Drive junto com a publicação.
 
 Quando a apresentacao for publicada no Google Drive, a mesma pasta tambem deve conter `publicacao.json`, baseado em `templates/publicacao.json`. O manifesto vincula a fonte oficial no GitHub ao artefato remoto e sinaliza edicoes mobile pendentes de reconciliacao. Consulte `docs/operacao-remota-e-drive.md`.
+
+O PPTX e os assets visuais são artefatos de distribuição: podem ser removidos do checkout depois da publicação verificada, desde que o ID e o hash do pacote de fontes estejam registrados em `publicacao.json`. O script de limpeza não remove referências compartilhadas nem dependências de PPTX usadas por outra apresentação.
 
 ## Fontes confiaveis
 

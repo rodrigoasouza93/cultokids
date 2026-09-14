@@ -4,14 +4,16 @@ Este guia permite continuar o trabalho das apresentações pelo telefone sem per
 
 ## Fonte oficial
 
-Para cada aula, a fonte oficial é sempre o conteúdo versionado no repositório:
+Durante o desenvolvimento, a fonte oficial é o conteúdo local do repositório:
 
 - `roteiro.md` para conteúdo, plano de slides e referências;
 - `gerar-pptx.js` para a composição editável;
 - assets em `assets/`;
 - `publicacao.json` para o vínculo com a cópia publicada no Google Drive.
 
-O arquivo `.pptx` e o Google Slides são entregáveis publicados. Eles não substituem o roteiro e o gerador como fonte oficial.
+Após uma publicação verificada, os assets visuais e o PPTX podem sair do checkout para manter o GitHub leve. Nesse estado, `roteiro.md`, `gerar-pptx.js`, `publicacao.json` e o pacote de fontes enviado ao Drive mantêm a rastreabilidade. O gerador só deve ser executado novamente depois de restaurar o pacote de fontes.
+
+O arquivo `.pptx` e o Google Slides são entregáveis publicados. Eles não substituem o roteiro e o gerador como fonte oficial; quando os assets forem arquivados, o ZIP de fontes no Drive completa a fonte restaurável.
 
 ## Publicar uma apresentação
 
@@ -20,6 +22,20 @@ O arquivo `.pptx` e o Google Slides são entregáveis publicados. Eles não subs
 3. Publicar o PPTX na pasta oficial do Google Drive.
 4. Preencher no manifesto o ID, a URL, o formato, a data de publicação e o commit Git da versão publicada.
 5. Fazer commit do manifesto junto com as fontes alteradas.
+
+## Fluxo de repositório leve
+
+Para uma apresentação já validada:
+
+1. Execute `node scripts/gerenciar-artefatos-apresentacao.mjs preparar apresentacoes/<slug>`.
+2. Envie o PPTX para a pasta `Prontas para apresentar` e o ZIP `*-fontes.zip` para o Drive.
+3. Leia os dois arquivos de volta e registre o ID do ZIP de fontes no manifesto.
+4. Execute `node scripts/gerenciar-artefatos-apresentacao.mjs limpar apresentacoes/<slug> --fontes-id <id-do-zip>`. O comando é simulação por padrão; acrescente `--apply` somente após confirmar a publicação.
+5. Revise as remoções, faça commit do manifesto e das exclusões e só então envie ao GitHub.
+
+O comando preserva assets compartilhados e PPTX usados como modelo por outra apresentação. Para restaurar uma fonte arquivada, use `node scripts/gerenciar-artefatos-apresentacao.mjs restaurar apresentacoes/<slug> --zip <arquivo.zip> --apply`; o manifesto atual não é substituído automaticamente.
+
+O `.gitignore` impede que novos PPTX e assets gerados entrem no Git, mas não remove arquivos que já estão rastreados. Para reduzir o checkout atual, revise as exclusões produzidas pelo script, faça um commit e envie-o ao GitHub. Isso reduz novos clones, mas o histórico antigo ainda conserva os blobs grandes; uma eventual reescrita de histórico e `push --force` é uma operação separada, destrutiva e deve ser autorizada explicitamente.
 
 Use Google Slides somente quando a colaboração ou a edição mobile realmente for necessária. Para a melhor fidelidade visual, mantenha o PPTX validado como artefato de entrega.
 

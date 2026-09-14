@@ -38,3 +38,9 @@ temp/
 work/
 output/
 outputs/
+
+# Artefatos de distribuição publicados no Google Drive
+# Os arquivos continuam disponíveis no Drive e podem ser restaurados pelo
+# pacote de fontes antes de uma nova edição.
+apresentacoes/*/*.pptx
+assets/gerados/

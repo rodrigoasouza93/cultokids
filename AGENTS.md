@@ -38,6 +38,6 @@ Quando uma tarefa corresponder a uma skill, leia o `SKILL.md` completo antes de 
 - Idioma final: português do Brasil (`pt-BR`) com ortografia oficial.
 - Apresentações: widescreen 16:9, fonte visível mínima de 24 pt, texto principal branco e alto contraste.
 - Conteúdo: linguagem simples, respeitosa, segura e biblicamente fiel.
-- Fonte oficial: `roteiro.md`, `gerar-pptx.js` e assets versionados; PPTX e Google Slides são artefatos publicados.
+- Fonte oficial durante a edição: `roteiro.md`, `gerar-pptx.js` e assets locais; após a publicação, o manifesto e o pacote de fontes no Drive preservam a rastreabilidade, enquanto PPTX e Google Slides permanecem como artefatos publicados.
 - Uma apresentação só está pronta após renderização e QA visual de todos os slides.
 - Uma publicação no Drive exige `publicacao.json` atualizado e sem edição mobile pendente não reconciliada.

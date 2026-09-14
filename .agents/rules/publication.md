@@ -2,7 +2,7 @@
 
 ## Fonte oficial
 
-- Manter `roteiro.md`, `gerar-pptx.js` e assets como fonte oficial.
+- Manter `roteiro.md`, `gerar-pptx.js` e assets como fonte oficial durante a edição. Se os artefatos pesados forem arquivados após a publicação, registrar no `publicacao.json` o pacote de fontes no Drive e restaurá-lo antes de editar ou regenerar.
 - Tratar PPTX, PDF e Google Slides como versões publicadas.
 - Não publicar uma nova versão enquanto existir alteração mobile conhecida que ainda não voltou para a fonte oficial.
 
