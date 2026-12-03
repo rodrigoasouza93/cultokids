@@ -15,6 +15,7 @@ required_files=(
 
 project_skills=(
   "criar-apresentacao-culto-kids"
+  "criar-video-culto-kids"
   "revisar-apresentacao-culto-kids"
   "publicar-apresentacao-culto-kids"
 )
@@ -75,6 +76,7 @@ fi
 
 claude_mirrored_skills=(
   "criar-apresentacao-culto-kids"
+  "criar-video-culto-kids"
   "revisar-apresentacao-culto-kids"
   "publicar-apresentacao-culto-kids"
   "presentation-design"

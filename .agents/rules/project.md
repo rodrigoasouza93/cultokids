@@ -6,6 +6,13 @@
 - Usar ortografia oficial, acentuação, cedilha e nomes bíblicos completos em todo texto visível, roteiro, template, PDF, slide e metadado.
 - Manter linguagem clara para colaboradores não técnicos e registrar decisões relevantes nos artefatos do projeto.
 
+## Áudio, narração e locução
+
+- Produzir todo áudio falado do Culto Kids em português do Brasil (`pt-BR`), com vocabulário e pronúncia naturais do Brasil.
+- Usar locução humana em português brasileiro ou síntese com voz explicitamente identificada como `pt-BR` no catálogo do provedor. Evitar vozes `pt-PT` e substituições automáticas de idioma ou região.
+- Conferir uma amostra da locução em português brasileiro antes de gerar o vídeo completo. Revisar nomes próprios, referências bíblicas, entonação, pausas e clareza da fala sobre a trilha.
+- Registrar o idioma e a voz ou locutor no material de produção. Se a pronúncia soar de outra variante de português, trocar a voz e conferir novamente antes de finalizar.
+
 ## Fontes e precedência
 
 - Tratar `AGENTS.md` como roteador, estas regras como políticas e `docs/` como especificação detalhada.

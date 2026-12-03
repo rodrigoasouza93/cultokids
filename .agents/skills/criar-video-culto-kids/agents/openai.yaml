@@ -1,0 +1,4 @@
+interface:
+  display_name: "Criar vídeo Culto Kids"
+  short_description: "Monta vídeos infantis com áudio pt-BR e legendas"
+  default_prompt: "Use $criar-video-culto-kids para montar um vídeo infantil para o telão, com locução em português brasileiro e legendas opcionais."

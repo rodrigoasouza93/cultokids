@@ -12,6 +12,7 @@ AGENTS.md                         # porta de entrada e roteamento
 │   └── publication.md
 └── skills/                       # procedimentos acionáveis
     ├── criar-apresentacao-culto-kids/
+    ├── criar-video-culto-kids/
     ├── revisar-apresentacao-culto-kids/
     ├── publicar-apresentacao-culto-kids/
     ├── presentation-design/      # dependência externa de design
@@ -21,6 +22,7 @@ CLAUDE.md                         # porta de entrada equivalente para o Claude
 .claude/
 └── skills/                       # espelhos finos das skills de .agents/skills/, para o Claude descobrir e disparar
     ├── criar-apresentacao-culto-kids/
+    ├── criar-video-culto-kids/
     ├── revisar-apresentacao-culto-kids/
     ├── publicar-apresentacao-culto-kids/
     ├── presentation-design/

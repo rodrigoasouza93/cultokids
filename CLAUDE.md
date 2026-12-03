@@ -40,6 +40,7 @@ execução para o Claude. Leia sempre o `SKILL.md` canônico completo antes de
 agir — o espelho existe só para o Claude encontrar a skill certa.
 
 - `criar-apresentacao-culto-kids`: criar ou alterar roteiro, assets, gerador e PPTX.
+- `criar-video-culto-kids`: criar ou revisar vídeos narrados, montar planos e cortes e preparar legendas.
 - `revisar-apresentacao-culto-kids`: executar QA visual, pedagógico, textual e bíblico.
 - `publicar-apresentacao-culto-kids`: publicar no Drive, manter `publicacao.json` e reconciliar edições mobile.
 - `presentation-design`: planejar hierarquia, composição, narrativa e carga cognitiva antes de gerar os slides.

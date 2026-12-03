@@ -16,6 +16,7 @@ Para os proximos testes, o fundo padrao dos slides deve ser azul estilo tela do 
 - `regras/`: ponte de compatibilidade para referências antigas.
 - `templates/`: modelos de briefing, QA e roteiros para novas apresentacoes.
 - `assets/`: imagens aprovadas para uso nas aulas.
+- `videos/`: roteiros e referências de produção dos vídeos. As exportações locais ficam em `output/`.
 - `referencias/`: apresentacoes e materiais usados como exemplo visual ou pedagogico.
 
 Consulte `docs/arquitetura-de-agentes.md` para entender como `AGENTS.md`, rules, skills, documentação e templates se relacionam.
