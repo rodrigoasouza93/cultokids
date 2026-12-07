@@ -16,9 +16,9 @@
 - Integridade do arquivo e geometria verificadas pelo finalizador da skill Presentations. A estrutura do PPTX também foi conferida para validar tamanho do slide, formatação e presença da condução completa nas notas dos 9 slides. A extração das notas foi corrigida antes da geração final.
 - Créditos, ilustrações reutilizadas e descrição do pedido ao ImageGen registrados no [roteiro](roteiro.md).
 
-## Entrega local
+## Publicação no Drive
 
 - [PowerPoint editável](culto-kids-2026-12-07-a-arvore-generosa.pptx).
 - [Vídeo a exibir após o slide 2](../../output/a-arvore-generosa/A-Arvore-Generosa-Culto-Kids-pt-BR-24-Planos-Com-Legendas.mp4). Retomar no slide 3.
-- Estado da publicação: local. Edição pelo celular e manifesto de publicação não se aplicam.
+- Estado da publicação: publicado em “Prontas para apresentar”. A leitura de volta confirmou nome, formato, pasta e SHA-256 do PPTX, do roteiro, do vídeo e do ZIP de fontes. Links e commit de origem registrados em [publicacao.json](publicacao.json).
 - A projeção e o volume dependem do equipamento da sala. A conferência foi feita nas renderizações locais.

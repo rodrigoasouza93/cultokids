@@ -12,19 +12,19 @@
     "artefato": "culto-kids-2026-12-07-a-arvore-generosa.pptx",
     "assets_estado": "presentes-durante-desenvolvimento",
     "pacote_fontes": {
-      "nome": "",
+      "nome": "culto-kids-2026-12-07-a-arvore-generosa-fontes.zip",
       "formato": "zip",
-      "arquivo_id": "",
-      "sha256": ""
+      "arquivo_id": "1EQXpwfLyl9I81c04oIvWsWdSr06EVdoe",
+      "sha256": "6f8697e52ca10c90e701732f08224d7e75fd0dc9d82cfd24a4315f42460208c3"
     }
   },
   "publicacao_drive": {
     "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
-    "arquivo_id": "",
-    "url": "",
+    "arquivo_id": "1l-3SyO-2TYJOaI4awhwqVJxR1iRovm2l",
+    "url": "https://docs.google.com/presentation/d/1l-3SyO-2TYJOaI4awhwqVJxR1iRovm2l/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true",
     "formato": "pptx",
-    "publicado_em": "",
-    "versao_git": ""
+    "publicado_em": "2026-12-07T13:25:33.773Z",
+    "versao_git": "7026d2b4a166e422c22ddb57b4c96e274bbcfc2f"
   },
   "artefato_local": {
     "estado": "presente",
@@ -32,6 +32,20 @@
     "tamanho_bytes": 19930114,
     "sha256": "e0c214825259408f1bae9570a03fda2c9059a220a56d2c2a22b2f1f8815d4edb"
   },
-  "estado": "rascunho",
-  "observacoes": "PPTX editável com 9 slides renderizados e revisados. Vídeo legendado exibido à parte após o slide 2."
+  "estado": "publicado",
+  "observacoes": "Leitura no Drive confirmou nome, formato, pasta e SHA-256 dos quatro arquivos. PPTX de 9 slides idêntico à cópia renderizada e revisada. Sem edição mobile pendente.",
+  "materiais_drive": {
+    "roteiro": {
+      "nome": "culto-kids-2026-12-07-a-arvore-generosa-roteiro.md",
+      "arquivo_id": "19Y39zOJ9usyqCu-V87Wr322wNb5HMznq",
+      "url": "https://drive.google.com/file/d/19Y39zOJ9usyqCu-V87Wr322wNb5HMznq/view?usp=drivesdk",
+      "sha256": "df53c737803cac66e8ba73c303503d0ef0e3c523ff1990a1132c7c379dcf19bb"
+    },
+    "video": {
+      "nome": "A-Arvore-Generosa-Culto-Kids-pt-BR-24-Planos-Com-Legendas.mp4",
+      "arquivo_id": "1PFU-mhnZCQuvCQOqwB9yMpXjqNWsarLy",
+      "url": "https://drive.google.com/file/d/1PFU-mhnZCQuvCQOqwB9yMpXjqNWsarLy/view?usp=drivesdk",
+      "sha256": "1f34a597482e3be1b6534209ab91b7ac883e53e25e723d75d8ebf701d4cb5a3c"
+    }
+  }
 }
