@@ -1,0 +1,37 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-12-07-a-arvore-generosa",
+    "data": "2026-12-07",
+    "titulo": "A Árvore Generosa — O cuidado de Jesus"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "culto-kids-2026-12-07-a-arvore-generosa.pptx",
+    "assets_estado": "presentes-durante-desenvolvimento",
+    "pacote_fontes": {
+      "nome": "",
+      "formato": "zip",
+      "arquivo_id": "",
+      "sha256": ""
+    }
+  },
+  "publicacao_drive": {
+    "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+    "arquivo_id": "",
+    "url": "",
+    "formato": "pptx",
+    "publicado_em": "",
+    "versao_git": ""
+  },
+  "artefato_local": {
+    "estado": "presente",
+    "nome": "culto-kids-2026-12-07-a-arvore-generosa.pptx",
+    "tamanho_bytes": 19930114,
+    "sha256": "e0c214825259408f1bae9570a03fda2c9059a220a56d2c2a22b2f1f8815d4edb"
+  },
+  "estado": "rascunho",
+  "observacoes": "PPTX editável com 9 slides renderizados e revisados. Vídeo legendado exibido à parte após o slide 2."
+}

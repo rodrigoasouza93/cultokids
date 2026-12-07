@@ -1,0 +1,11 @@
+{
+  "name": "2026-12-07-a-arvore-generosa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node gerar-pptx.js"
+  },
+  "dependencies": {
+    "@oai/artifact-tool": "2.8.188"
+  }
+}
