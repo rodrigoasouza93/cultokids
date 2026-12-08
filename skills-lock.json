@@ -1,11 +1,99 @@
 {
-  "version": 1,
   "skills": {
+    "ffmpeg": {
+      "commit": "ced15c00efb8e896ac4bc3be2cec56bb3d2d0e27",
+      "computedHash": "8eb6151a44cc631404ab9c718bbc8552f6422b3ea44292cf47fc5d04c770014f",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/ffmpeg/SKILL.md",
+      "source": "digitalsamba/agent-video-toolkit",
+      "sourceType": "github"
+    },
     "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/find-skills/SKILL.md",
-      "computedHash": "781bd6d3f9b19f8c9af6b53d8d0e4876d0183841b565db34ca7092ffa412d111"
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "gws-drive": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "c3c5d0d9927c97ef3f4ad9614440965d3fae6124728e74acc4b33a42f1ceb9ea",
+      "installMode": "copy",
+      "skillPath": "skills/gws-drive/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github"
+    },
+    "gws-drive-upload": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "62379de09b79f157cd654f6add56fe4eb0ffe4b6fbe7a2ccacb89f179205bb20",
+      "installMode": "copy",
+      "skillPath": "skills/gws-drive-upload/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github"
+    },
+    "gws-slides": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "1f4ac15d11a956e3b331c81ce518c9b471cefb19a15f40ec387593374b514d51",
+      "installMode": "copy",
+      "skillPath": "skills/gws-slides/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github"
+    },
+    "pdf": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "c9c58ce1e1c334d4beb50dfe97aee27aee1d074aed17b3aa1df03b8982028200",
+      "installMode": "copy",
+      "skillPath": "skills/pdf/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "pptx": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "e3c37c284de3a271a7e135d0cea5ead7cfaf002b83719d72e958963ccc5dd52f",
+      "installMode": "copy",
+      "skillPath": "skills/pptx/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "remotion-best-practices": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "f4dfae9c1b7d3ae4af86983b706fbbeb539e9b771927d86daf0541d55186135e",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-captions": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "a688cbf375a867987906cf3c93383bd1a40e500573a8dc7fc8a219527418260e",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-captions/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "skill-creator": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc",
+      "installMode": "copy",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "slides": {
+      "commit": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
+      "computedHash": "059825b15a508a5f1533ab646f968ffcbcdbb8eadd76c2d122151bfbcf19d287",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/slides/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    },
+    "video-design": {
+      "commit": "ced15c00efb8e896ac4bc3be2cec56bb3d2d0e27",
+      "computedHash": "14166883547b8798a65af8a84ceab2e82e3f10df95915f2507037b1447505cd9",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/video-design/SKILL.md",
+      "source": "digitalsamba/agent-video-toolkit",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

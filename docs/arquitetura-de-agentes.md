@@ -15,9 +15,20 @@ AGENTS.md                         # porta de entrada e roteamento
     ├── criar-video-culto-kids/
     ├── revisar-apresentacao-culto-kids/
     ├── publicar-apresentacao-culto-kids/
-    ├── presentation-design/      # dependência externa de design
-    ├── baoyu-slide-deck/         # laboratório de direção visual
-    └── canvas-design/            # direção de arte e assets estáticos
+    ├── pptx/                     # dependência externa: PPTX editável e renderização
+    ├── pdf/                      # dependência externa: leitura e geração de PDF
+    ├── slides/                   # dependência externa: direção visual e layouts
+    ├── presentation-design/      # dependência externa: diagnóstico e narrativa
+    ├── canvas-design/            # dependência externa: direção de arte e assets
+    ├── video-design/             # dependência externa: direção visual de vídeo
+    ├── ffmpeg/                   # dependência externa: montagem e legendas FFmpeg
+    ├── remotion-best-practices/  # dependência externa: vídeos em React/Remotion
+    ├── remotion-captions/        # dependência externa: legendas em Remotion
+    ├── gws-drive/                # dependência externa: Google Drive via CLI gws
+    ├── gws-drive-upload/         # dependência externa: upload ao Drive via CLI gws
+    ├── gws-slides/               # dependência externa: Google Slides via CLI gws
+    ├── skill-creator/            # dependência externa: criação e validação de skills
+    └── find-skills/              # dependência externa: busca no registro skills.sh
 CLAUDE.md                         # porta de entrada equivalente para o Claude
 .claude/
 └── skills/                       # espelhos finos das skills de .agents/skills/, para o Claude descobrir e disparar
@@ -25,9 +36,19 @@ CLAUDE.md                         # porta de entrada equivalente para o Claude
     ├── criar-video-culto-kids/
     ├── revisar-apresentacao-culto-kids/
     ├── publicar-apresentacao-culto-kids/
+    ├── pptx/
+    ├── pdf/
+    ├── slides/
     ├── presentation-design/
-    ├── baoyu-slide-deck/
-    └── canvas-design/
+    ├── canvas-design/
+    ├── video-design/
+    ├── ffmpeg/
+    ├── remotion-best-practices/
+    ├── remotion-captions/
+    ├── gws-drive/
+    ├── gws-drive-upload/
+    ├── gws-slides/
+    └── skill-creator/
 docs/                             # especificações detalhadas para consulta
 templates/                        # modelos reutilizáveis de artefatos
 ```

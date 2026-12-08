@@ -11,15 +11,14 @@ para não haver duas fontes divergentes (ver `docs/arquitetura-de-agentes.md`).
 
 ## Diferenças de execução para o Claude
 
-- Onde o procedimento citar a **skill global `presentations`**: gere o PPTX
-  com `node gerar-pptx.js` na pasta da apresentação e renderize/inspecione
-  os slides convertendo com LibreOffice —
-  `soffice --headless --convert-to png --outdir <pasta-saida> <arquivo.pptx>`
-  — depois leia as imagens geradas.
-- Onde citar **`imagegen`** para um asset que falte: use a ferramenta de
-  geração de imagem disponível na sessão atual, se houver; senão, avise o
+- Onde o procedimento citar a **skill local `pptx`**: gere o PPTX com
+  `node gerar-pptx.js` na pasta da apresentação e renderize/inspecione os
+  slides seguindo a própria skill `.agents/skills/pptx/SKILL.md` (ou convertendo
+  com LibreOffice — `soffice --headless --convert-to png --outdir <pasta-saida> <arquivo.pptx>`
+  — para depois ler as imagens geradas).
+- Onde citar geração de imagem para um asset que falte: use a ferramenta ou
+  subagente de geração de imagem disponível na sessão atual; senão, avise o
   usuário e prefira um asset já aprovado em `assets/`.
-- O fluxo automático com `.baoyu-skills/baoyu-slide-deck/EXTEND.md` usa a
-  skill `baoyu-slide-deck` (espelhada em `.claude/skills/baoyu-slide-deck/`)
-  só para explorar direção visual — nunca como gerador do PPTX final.
+- Para direção visual e composição antes de codificar, consulte `slides` e
+  `presentation-design` mantendo o PPTX final totalmente editável.
 - Publicação é uma etapa separada: use a skill `publicar-apresentacao-culto-kids`.

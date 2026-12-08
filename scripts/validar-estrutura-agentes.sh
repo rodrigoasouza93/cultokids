@@ -23,8 +23,18 @@ project_skills=(
 external_skills=(
   "find-skills"
   "presentation-design"
-  "baoyu-slide-deck"
   "canvas-design"
+  "pptx"
+  "pdf"
+  "skill-creator"
+  "slides"
+  "ffmpeg"
+  "video-design"
+  "gws-drive"
+  "gws-drive-upload"
+  "gws-slides"
+  "remotion-best-practices"
+  "remotion-captions"
 )
 
 for file in "${required_files[@]}"; do
@@ -63,7 +73,7 @@ for skill in "${external_skills[@]}"; do
     exit 1
   fi
 
-  if ! grep -q "^name: $skill\$" <(tr -d '\r' < "$skill_file"); then
+  if ! grep -Eq "^name:[[:space:]]*[\"']?$skill[\"']?\$" <(tr -d '\r' < "$skill_file"); then
     echo "Nome inconsistente em: $skill_file" >&2
     exit 1
   fi
@@ -80,8 +90,18 @@ claude_mirrored_skills=(
   "revisar-apresentacao-culto-kids"
   "publicar-apresentacao-culto-kids"
   "presentation-design"
-  "baoyu-slide-deck"
   "canvas-design"
+  "pptx"
+  "pdf"
+  "skill-creator"
+  "slides"
+  "ffmpeg"
+  "video-design"
+  "gws-drive"
+  "gws-drive-upload"
+  "gws-slides"
+  "remotion-best-practices"
+  "remotion-captions"
 )
 
 for skill in "${claude_mirrored_skills[@]}"; do
@@ -92,7 +112,7 @@ for skill in "${claude_mirrored_skills[@]}"; do
     exit 1
   fi
 
-  if ! grep -q "^name: $skill\$" <(tr -d '\r' < "$mirror_file"); then
+  if ! grep -Eq "^name:[[:space:]]*[\"']?$skill[\"']?\$" <(tr -d '\r' < "$mirror_file"); then
     echo "Nome inconsistente no espelho: $mirror_file" >&2
     exit 1
   fi

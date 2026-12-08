@@ -12,7 +12,7 @@ Publicar somente uma versão validada e manter rastreabilidade entre o repositó
 1. Fazer escrita externa somente quando o pedido autorizar publicação, upload, importação ou atualização remota.
 2. Ler `../../../AGENTS.md`, `../../rules/publication.md` e `../../../docs/operacao-remota-e-drive.md`.
 3. Ler `roteiro.md`, `gerar-pptx.js`, `qa.md`, PPTX e `publicacao.json` da apresentação.
-4. Usar as skills e conectores de Google Drive ou Google Slides adequados ao formato solicitado.
+4. Usar as skills locais `gws-drive`, `gws-drive-upload` e `gws-slides` (via CLI `gws`) ou o conector MCP de Google Drive/Google Slides disponível na sessão, adequado ao formato solicitado.
 
 ## Verificar antes de publicar
 

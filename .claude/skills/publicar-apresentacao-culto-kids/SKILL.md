@@ -10,11 +10,12 @@ Leia o arquivo inteiro antes de agir.
 
 ## Diferenças de execução para o Claude
 
-- O Claude não traz um conector de Google Drive/Slides por padrão. Antes de
-  publicar, procure um conector adequado no registro de MCP da sessão
-  (ferramenta de busca de conectores); se não houver nenhum disponível,
-  avise o usuário e peça para conectar um em vez de simular a publicação ou
-  pular a etapa de leitura de volta do artefato remoto.
+- Se o CLI `gws` estiver configurado na máquina, utilize as skills locais
+  `gws-drive`, `gws-drive-upload` e `gws-slides`. Caso contrário, procure um
+  conector de Google Drive/Slides no registro de MCP da sessão antes de
+  publicar; se nenhum estiver disponível, avise o usuário e peça para
+  configurar/conectar um em vez de simular a publicação ou pular a etapa de
+  leitura de volta do artefato remoto.
 - Mantenha a leitura de conferência do artefato publicado (título,
   quantidade de slides, formato) como parte obrigatória, mesmo usando um
   conector diferente do previsto originalmente no procedimento.

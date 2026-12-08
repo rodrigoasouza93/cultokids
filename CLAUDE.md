@@ -43,39 +43,47 @@ agir — o espelho existe só para o Claude encontrar a skill certa.
 - `criar-video-culto-kids`: criar ou revisar vídeos narrados, montar planos e cortes e preparar legendas.
 - `revisar-apresentacao-culto-kids`: executar QA visual, pedagógico, textual e bíblico.
 - `publicar-apresentacao-culto-kids`: publicar no Drive, manter `publicacao.json` e reconciliar edições mobile.
-- `presentation-design`: planejar hierarquia, composição, narrativa e carga cognitiva antes de gerar os slides.
-- `baoyu-slide-deck`: explorar direção visual, estilos e prompts; não usar seus slides rasterizados como PPTX final editável.
+- `pptx`: gerar, editar, validar e renderizar apresentações `.pptx` editáveis.
+- `pdf`: extrair, montar, validar e manipular arquivos `.pdf`.
+- `slides`: apoiar direção visual, estratégias de composição e layout de slides; não substituir o gerador oficial PPTX editável.
+- `presentation-design`: planejar hierarquia, composição, narrativa e carga cognitiva antes de gerar os slides; não substituir o gerador oficial PPTX editável.
 - `canvas-design`: criar conceitos de direção de arte e assets estáticos; não substituir o gerador oficial da apresentação.
+- `video-design`: definir direção visual, paleta e escala tipográfica para vídeos 16:9.
+- `ffmpeg`: cortar, mixar áudio, aplicar legendas e exportar MP4 H.264/AAC.
+- `remotion-best-practices`: orientar vídeos programáticos em React/Remotion quando aplicável.
+- `remotion-captions`: transcrever, sincronizar e animar legendas em projetos Remotion.
+- `gws-drive`: gerenciar arquivos e pastas no Google Drive via CLI `gws`.
+- `gws-drive-upload`: enviar PPTX, PDF e pacotes de fontes ao Google Drive via CLI `gws`.
+- `gws-slides`: ler e conferir apresentações no Google Slides via CLI `gws`.
+- `skill-creator`: criar, melhorar e validar skills (incluindo `quick_validate.py`).
 
 `find-skills` (em `.agents/skills/find-skills/`) não tem espelho: é um
-instalador de skills do ecossistema OpenAI/Codex. No Claude, use as
-ferramentas nativas de descoberta de skills da sessão para o mesmo fim.
+instalador de CLI para o ecossistema `skills.sh`. No Claude, use `npx skills`
+ou as ferramentas nativas de descoberta de skills da sessão para o mesmo fim.
 
 ## Equivalências de ferramentas para o Claude
 
-O procedimento canônico das skills foi escrito pensando em ferramentas
-globais do Codex que o Claude não tem. Use estas equivalências sempre que o
-`SKILL.md` canônico citar:
+As skills locais já cobrem a maior parte do fluxo; observe apenas estas
+adaptações quando o procedimento depender de ferramenta de ambiente:
 
-- **skill global `presentations`** (gerar, editar, renderizar e inspecionar o
-  PPTX): gere com `node gerar-pptx.js` dentro da pasta da apresentação (usa
-  `pptxgenjs`); para renderizar e inspecionar cada slide, converta com o
-  LibreOffice —
+- **skill local `pptx`** (gerar, editar, renderizar e inspecionar o PPTX): gere
+  com `node gerar-pptx.js` dentro da pasta da apresentação (usa `pptxgenjs`);
+  para renderizar e inspecionar cada slide, use os scripts de
+  `.agents/skills/pptx/scripts/` ou converta com o LibreOffice —
   `soffice --headless --convert-to png --outdir <pasta-saida> <arquivo.pptx>`
   (ou `--convert-to pdf` e revisar página a página) — e leia as imagens
   geradas com a ferramenta de leitura de arquivos.
-- **skill `imagegen`** (gerar um asset que falte): use a ferramenta de
-  geração de imagem disponível nesta sessão do Claude, se houver; sem uma
+- **geração de imagem** (quando faltar um asset aprovado): use a ferramenta ou
+  subagente de geração de imagem disponível nesta sessão, se houver; sem uma
   ferramenta assim, avise o usuário e prefira reaproveitar um asset já
   aprovado em `assets/` ou pedir a imagem a ele.
-- **skill `pdf`**: equivale à skill `anthropic-skills:pdf` desta sessão —
-  dispare-a normalmente pela ferramenta `Skill` quando o entregável for ou
-  envolver um PDF.
-- **conectores de Google Drive / Google Slides** (publicação): o Claude não
-  traz um conector do Drive por padrão. Procure um conector adequado no
-  registro de MCP da sessão (ferramenta de busca de conectores) antes de
+- **skill local `pdf`**: use a skill `pdf` instalada no projeto (espelhada em
+  `.claude/skills/pdf/`) quando o entregável for ou envolver um PDF.
+- **Google Drive / Google Slides** (publicação): se o CLI `gws` estiver
+  configurado, use `gws-drive`, `gws-drive-upload` e `gws-slides`. Caso
+  contrário, procure um conector adequado no registro de MCP da sessão antes de
   publicar; se nenhum estiver disponível, avise o usuário e peça para
-  conectar um, em vez de simular a publicação.
+  configurar/conectar um, em vez de simular a publicação.
 
 ## Manter isso em dia
 

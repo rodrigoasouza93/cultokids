@@ -12,7 +12,7 @@ Avaliar o artefato renderizado e sua fonte oficial, registrando evidências e di
 1. Ler `../../../AGENTS.md`, `../../rules/content-and-safety.md` e `../../rules/slides.md`.
 2. Ler `../../../docs/especificacoes-apresentacoes.md` e `../../../templates/qa-apresentacao.md`.
 3. Identificar `roteiro.md`, `gerar-pptx.js`, PPTX, `qa.md`, assets e `publicacao.json` da aula.
-4. Usar a skill global `presentations` para renderizar e inspecionar todos os slides. Usar a skill `pdf` quando um PDF facilitar a conferência ou fizer parte do entregável.
+4. Usar a skill local `pptx` para renderizar e inspecionar todos os slides. Usar a skill local `pdf` quando um PDF facilitar a conferência ou fizer parte do entregável.
 
 ## Executar o QA
 

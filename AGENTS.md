@@ -25,13 +25,35 @@ Use `referencias/` somente para consulta. Nunca altere os originais. Use os asse
 
 ## Skills locais
 
+### Fluxos do Culto Kids
+
 - `.agents/skills/criar-apresentacao-culto-kids/`: criar ou alterar roteiro, assets, gerador e PPTX.
 - `.agents/skills/criar-video-culto-kids/`: criar ou revisar vídeos narrados, montar planos e cortes e preparar legendas.
 - `.agents/skills/revisar-apresentacao-culto-kids/`: executar QA visual, pedagógico, textual e bíblico.
 - `.agents/skills/publicar-apresentacao-culto-kids/`: publicar no Drive, manter `publicacao.json` e reconciliar edições mobile.
-- `.agents/skills/presentation-design/`: planejar hierarquia, composição, narrativa e carga cognitiva antes de gerar os slides.
-- `.agents/skills/baoyu-slide-deck/`: explorar direção visual, estilos e prompts; não usar seus slides rasterizados como PPTX final editável.
-- `.agents/skills/canvas-design/`: criar conceitos de direção de arte e assets estáticos; não substituir o gerador oficial da apresentação.
+
+### Apresentações, documentos e design
+
+- `.agents/skills/pptx/`: gerar, editar, validar e renderizar apresentações `.pptx` editáveis.
+- `.agents/skills/pdf/`: extrair, montar, validar e manipular arquivos `.pdf`.
+- `.agents/skills/slides/`: apoiar direção visual, estratégias de composição e layout de slides; não substituir o gerador oficial PPTX editável.
+- `.agents/skills/presentation-design/`: planejar hierarquia, composição, narrativa e carga cognitiva antes de gerar os slides; não substituir o gerador oficial PPTX editável.
+- `.agents/skills/canvas-design/`: criar conceitos de direção de arte e assets estáticos; não substituir o gerador oficial PPTX editável.
+
+### Vídeo e legendas
+
+- `.agents/skills/video-design/`: definir direção visual, paleta, escala tipográfica e revisão por folha de contato para vídeos 16:9.
+- `.agents/skills/ffmpeg/`: cortar, mixar áudio, gerar ou queimar legendas e exportar MP4 H.264/AAC.
+- `.agents/skills/remotion-best-practices/`: orientar vídeos programáticos em React/Remotion quando aplicável.
+- `.agents/skills/remotion-captions/`: transcrever, sincronizar e animar legendas em projetos Remotion.
+
+### Google Workspace e manutenção de skills
+
+- `.agents/skills/gws-drive/`: gerenciar arquivos e pastas no Google Drive via CLI `gws`.
+- `.agents/skills/gws-drive-upload/`: enviar PPTX, PDF e pacotes de fontes ao Google Drive via CLI `gws`.
+- `.agents/skills/gws-slides/`: ler e conferir apresentações no Google Slides via CLI `gws`.
+- `.agents/skills/skill-creator/`: criar, melhorar, avaliar e validar skills (incluindo `quick_validate.py`).
+- `.agents/skills/find-skills/`: descobrir e instalar novas skills pelo registro `skills.sh`.
 
 Quando uma tarefa corresponder a uma skill, leia o `SKILL.md` completo antes de agir. Combine skills quando o pedido cobrir mais de uma etapa do ciclo de vida.
 

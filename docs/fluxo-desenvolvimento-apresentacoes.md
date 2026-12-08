@@ -14,7 +14,7 @@ Este fluxo padroniza como criar, revisar e entregar apresentações do Culto Kid
 
 ### Fluxo principal: PPTX editavel
 
-Use a skill `presentations` para criar, editar, renderizar, revisar e exportar arquivos `.pptx`.
+Use a skill `pptx` para criar, editar, renderizar, revisar e exportar arquivos `.pptx`.
 
 Regras para esse caminho:
 
@@ -25,7 +25,7 @@ Regras para esse caminho:
 
 ### Assets visuais
 
-Use `imagegen` quando for necessario criar imagens novas, por exemplo:
+Use a ferramenta ou subagente de geracao de imagens do ambiente (por exemplo, `image-generator` no Antigravity) quando for necessario criar imagens novas, por exemplo:
 
 - cenas biblicas em estilo infantil;
 - variacoes visuais da Vovo Docura;
@@ -56,7 +56,7 @@ O QA deve verificar:
 
 ### Google Slides e Google Drive
 
-Use `google-drive:google-slides` e o MCP do Google Drive apenas quando o destino precisar ser Google Slides, revisao colaborativa ou armazenamento no Drive.
+Use as skills `gws-drive`, `gws-drive-upload` e `gws-slides` (via CLI `gws`) ou o conector MCP do Google Drive apenas quando o destino precisar ser Google Slides, revisao colaborativa ou armazenamento no Drive.
 
 Pasta oficial de apresentacoes criadas:
 
@@ -65,7 +65,7 @@ Pasta oficial de apresentacoes criadas:
 
 Fluxo recomendado:
 
-1. Criar primeiro o PPTX local com `presentations`.
+1. Criar primeiro o PPTX local com a skill `pptx`.
 2. Verificar visualmente o PPTX local.
 3. Importar para Google Slides quando necessario, preferencialmente dentro da pasta oficial do Drive.
 4. Fazer leitura de volta pelo conector para confirmar titulo, quantidade de slides e conteudo.

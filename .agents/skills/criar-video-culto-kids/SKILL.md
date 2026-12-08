@@ -15,6 +15,7 @@ Leia as regras de [projeto e áudio](../../rules/project.md) e de [conteúdo inf
 
 ## Planos e montagem
 
+- Use as skills locais `video-design` (direção visual, paleta por ato, escala tipográfica e revisão em folha de contato) e `ffmpeg` (cortes, mixagem de voz/trilha, legendas SRT/embutidas e exportação MP4 H.264/AAC). Quando o vídeo exigir animação programática em React, combine com `remotion-best-practices` e `remotion-captions`.
 - Planeje cortes por acontecimentos da fala. Alterne planos abertos para situar a ação, planos médios para mostrar o que acontece e closes para destacar objetos ou reações. Dê mais tempo às cenas que pedem pausa. A quantidade de planos depende do roteiro.
 - Use as imagens aprovadas como referências de continuidade. Gere novos ângulos ou faça reenquadramentos fixos para detalhes. Confira personagens, figurinos, cenário e o estado dos objetos de uma imagem para a seguinte.
 - Para a montagem ilustrada, prefira cortes entre quadros estáveis. Se houver movimento de câmera, confira a reprodução em tamanho de projeção. Quando houver saltos no zoom ou tremulação nos detalhes, volte ao quadro fixo ou ajuste a interpolação.

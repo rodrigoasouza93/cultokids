@@ -13,8 +13,8 @@ Produzir a apresentação a partir de fontes versionáveis e terminar com um PPT
 2. Ler `../../../docs/especificacoes-apresentacoes.md` e `../../../docs/fluxo-desenvolvimento-apresentacoes.md`.
 3. Ler o briefing fornecido ou usar `../../../templates/briefing-nova-apresentacao.md` como estrutura.
 4. Inspecionar apresentações semelhantes em `../../../apresentacoes/` e modelos em `../../../referencias/` sem alterar as referências.
-5. Usar a skill global `presentations` para gerar, editar, renderizar e inspecionar o PPTX. Usar `imagegen` somente quando faltar um asset adequado.
-6. Quando o usuário autorizar um fluxo automático, aplicar as preferências de `.baoyu-skills/baoyu-slide-deck/EXTEND.md`, dispensar revisões intermediárias e retornar somente ao concluir ou diante de um bloqueio real.
+5. Usar a skill local `pptx` para gerar, editar, renderizar e inspecionar o PPTX, apoiando a direção visual e a composição com `slides` e `presentation-design`. Para gerar imagens quando faltar um asset aprovado, usar a ferramenta ou subagente de geração de imagens do ambiente (por exemplo, `image-generator` no Antigravity).
+6. Quando o usuário autorizar um fluxo automático, adotar estilo de ilustração infantil vetorial em `pt-BR`, dispensar revisões intermediárias e retornar somente ao concluir ou diante de um bloqueio real.
 
 ## Criar uma apresentação
 
@@ -44,7 +44,7 @@ Produzir a apresentação a partir de fontes versionáveis e terminar com um PPT
 - Usar imagens e cores em todos ou quase todos os slides sem perder contraste.
 - Incluir momentos claros de pergunta, repetição ou participação.
 - Manter o PPTX editável; não rasterizar o deck inteiro.
-- Não publicar no Drive sem pedido explícito. Para publicação, usar `$publicar-apresentacao-culto-kids`.
+- Não publicar no Drive sem pedido explícito. Para publicação, usar `publicar-apresentacao-culto-kids`.
 
 ## Entregar
 
