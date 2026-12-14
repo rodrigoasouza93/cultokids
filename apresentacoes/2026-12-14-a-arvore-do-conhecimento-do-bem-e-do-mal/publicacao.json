@@ -1,0 +1,39 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-12-14-a-arvore-do-conhecimento-do-bem-e-do-mal",
+    "data": "2026-12-14",
+    "titulo": "A árvore do conhecimento do bem e do mal"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "A-arvore-do-conhecimento-revisada.pptx",
+    "assets_estado": "presentes-durante-desenvolvimento",
+    "pacote_fontes": {
+      "nome": "culto-kids-2026-12-14-a-arvore-do-conhecimento-do-bem-e-do-mal-fontes.zip",
+      "formato": "zip",
+      "arquivo_id": "1f-52H0OHNRsoh-Zq3BamPsvGC8v0Rgoo",
+      "sha256": "d75438b109fb0935604cd2fb502cee148e16ebcd3528eee4467d759e727715b0",
+      "url": "https://drive.google.com/file/d/1f-52H0OHNRsoh-Zq3BamPsvGC8v0Rgoo/view?usp=drivesdk"
+    }
+  },
+  "publicacao_drive": {
+    "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+    "arquivo_id": "1IbZatWd5yI65yn-QeDrduMWhFBGmxoZ1",
+    "url": "https://docs.google.com/presentation/d/1IbZatWd5yI65yn-QeDrduMWhFBGmxoZ1/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true",
+    "formato": "pptx",
+    "publicado_em": "2026-12-14T00:31:46.975Z",
+    "versao_git": "493ca8bda147700d62c88df556be54440fc3e50a",
+    "nome": "culto-kids-2026-12-14-a-arvore-do-conhecimento-do-bem-e-do-mal.pptx"
+  },
+  "artefato_local": {
+    "estado": "presente",
+    "nome": "A-arvore-do-conhecimento-revisada.pptx",
+    "tamanho_bytes": 19987227,
+    "sha256": "adf89a4a03655ee3cf08e35efabf914684c8f72b2c508264b3ae84818e009fa1"
+  },
+  "estado": "publicado",
+  "observacoes": "PPTX de 16 slides e ZIP de fontes conferidos no Drive por nome, formato, pasta e SHA-256. Sem edição móvel pendente."
+}
