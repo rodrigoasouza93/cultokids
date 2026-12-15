@@ -28,6 +28,8 @@ Use `referencias/` somente para consulta. Nunca altere os originais. Use os asse
 ### Fluxos do Culto Kids
 
 - `.agents/skills/criar-apresentacao-culto-kids/`: criar ou alterar roteiro, assets, gerador e PPTX.
+- `.agents/skills/direcao-de-arte-culto-kids/`: usar ao planejar ou revisar cenas ilustradas e continuidade visual.
+- `.agents/skills/participacao-culto-kids/`: usar ao escrever ou revisar perguntas e atividades para turmas de idades variadas.
 - `.agents/skills/criar-video-culto-kids/`: criar ou revisar vídeos narrados, montar planos e cortes e preparar legendas.
 - `.agents/skills/revisar-apresentacao-culto-kids/`: executar QA visual, pedagógico, textual e bíblico.
 - `.agents/skills/publicar-apresentacao-culto-kids/`: publicar no Drive, manter `publicacao.json` e reconciliar edições mobile.
