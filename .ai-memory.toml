@@ -1,0 +1,13 @@
+# ai-memory: marcador do repositório.
+# Com o modo allowlist, só repositórios com este arquivo são capturados.
+# ignore_paths descarta localmente qualquer evento (leitura, edição ou comando)
+# que cite estes caminhos, antes de ir para o servidor. É best-effort em comandos
+# shell com variáveis, `cd` ou scripts.
+
+[capture]
+ignore_paths = [
+  ".env",
+  ".env.*",
+  "**/.env",
+  "**/.env.*",
+]
