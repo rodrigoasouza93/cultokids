@@ -1,0 +1,37 @@
+{
+  "$schema": "https://cultokids.local/schema/publicacao-v1.json",
+  "apresentacao": {
+    "slug": "2026-12-21-o-nascimento-de-jesus-v2",
+    "data": "2026-12-21",
+    "titulo": "O nascimento de Jesus"
+  },
+  "fonte_oficial": {
+    "tipo": "repositorio",
+    "roteiro": "roteiro.md",
+    "gerador": "gerar-pptx.js",
+    "artefato": "culto-kids-2026-12-21-o-nascimento-de-jesus-v2.pptx",
+    "assets_estado": "presentes-durante-desenvolvimento",
+    "pacote_fontes": {
+      "nome": "",
+      "formato": "zip",
+      "arquivo_id": "",
+      "sha256": ""
+    }
+  },
+  "publicacao_drive": {
+    "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
+    "arquivo_id": "",
+    "url": "",
+    "formato": "pptx",
+    "publicado_em": "",
+    "versao_git": ""
+  },
+  "artefato_local": {
+    "estado": "presente",
+    "nome": "culto-kids-2026-12-21-o-nascimento-de-jesus-v2.pptx",
+    "tamanho_bytes": 12813999,
+    "sha256": "54eba401a9bff5c52c849b6f1f88e3d5a725f571514f91b04ffaa96d54840f75"
+  },
+  "estado": "rascunho",
+  "observacoes": "PPTX de 16 slides validado no QA. Ainda não publicado: a sessão não tinha o CLI gws nem um conector capaz de enviar o PPTX (12,8 MB) ao Drive."
+}
