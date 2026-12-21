@@ -87,6 +87,37 @@ adaptações quando o procedimento depender de ferramenta de ambiente:
   publicar; se nenhum estiver disponível, avise o usuário e peça para
   configurar/conectar um, em vez de simular a publicação.
 
+## Orquestração no T3 Code (Opus 5.5 + Astra 6.3)
+
+Neste projeto o T3 Code roda com o **Claude Opus 5.5, esforço `medium`**,
+como orquestrador (padrão do projeto), e delega a execução ao **Astra 6.3,
+esforço `medium`**, pelo provedor Codex. Esta instrução vale como pedido
+permanente do usuário para usar delegados neste repositório.
+
+- **Como delegar:** `delegate_task` com
+  `target: { providerInstanceId: "codex", model: "gpt-6.3-astra",
+  options: { reasoningEffort: "medium" } }`. Chame
+  `orchestrator_capabilities` uma vez por thread antes do primeiro
+  `delegate_task`. Se o Astra 6.3 não estiver disponível, avise o usuário;
+  não troque de modelo nem faça o trabalho sozinho sem perguntar.
+- **O que fica com o Opus (orquestrador):** entender o pedido, ler regras e
+  skills, montar o briefing (tema, passagem bíblica, faixa etária, número de
+  slides, assets aprovados), dividir o trabalho, revisar o resultado do
+  Astra, conduzir o QA final (`revisar-apresentacao-culto-kids`) e decidir
+  sobre publicação (`publicar-apresentacao-culto-kids`), que sempre exige
+  confirmação do usuário.
+- **O que vai para o Astra (executor):** escrever `roteiro.md`, implementar
+  ou alterar `gerar-pptx.js`, preparar assets, gerar o PPTX com
+  `node gerar-pptx.js` e renderizar os slides para revisão.
+- **Briefing do delegado:** sempre inclua no `task` o caminho da pasta em
+  `apresentacoes/`, as skills canônicas a ler em `.agents/skills/` (o
+  Astra lê `AGENTS.md`, não o espelho `.claude/skills/`), as regras de
+  `.agents/rules/` pertinentes e o critério de pronto (PPTX gerado e
+  slides renderizados sem erro).
+- **Revisão:** achados pequenos o Opus corrige direto; ajustes maiores voltam
+  ao Astra em um novo `delegate_task` com os achados. Nada é dado como pronto
+  sem o QA visual de todos os slides feito pelo Opus.
+
 ## Manter isso em dia
 
 Ao criar ou alterar uma skill em `.agents/skills/`, atualize também o
