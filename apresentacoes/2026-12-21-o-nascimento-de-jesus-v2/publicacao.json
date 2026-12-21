@@ -29,9 +29,9 @@
   "artefato_local": {
     "estado": "presente",
     "nome": "culto-kids-2026-12-21-o-nascimento-de-jesus-v2.pptx",
-    "tamanho_bytes": 12813999,
-    "sha256": "54eba401a9bff5c52c849b6f1f88e3d5a725f571514f91b04ffaa96d54840f75"
+    "tamanho_bytes": 16070640,
+    "sha256": "f30021ff4d65d64ec318dbedcd52c7a3b4df82a72310647d14a0f5be24a1d84e"
   },
   "estado": "rascunho",
-  "observacoes": "PPTX de 16 slides validado no QA. Ainda não publicado: a sessão não tinha o CLI gws nem um conector capaz de enviar o PPTX (12,8 MB) ao Drive."
+  "observacoes": "PPTX de 20 slides (versículo Isaías 9:6 e hino Harpa Cristã 545 no início) validado no QA. Ainda não publicado: a sessão não tinha o CLI gws nem um conector capaz de enviar o PPTX ao Drive."
 }
