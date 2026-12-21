@@ -12,19 +12,21 @@
     "artefato": "culto-kids-2026-12-21-o-nascimento-de-jesus-v2.pptx",
     "assets_estado": "presentes-durante-desenvolvimento",
     "pacote_fontes": {
-      "nome": "",
+      "nome": "culto-kids-2026-12-21-o-nascimento-de-jesus-v2-fontes.zip",
       "formato": "zip",
-      "arquivo_id": "",
-      "sha256": ""
+      "arquivo_id": "1vpxQ2GesnYLwWSR3tcDrTbzXoMPhk3MQ",
+      "sha256": "d99362d6dc293e23df26ce1e316a13ac2eb9797e0c36dbfc2dc976989e72fbc4",
+      "url": "https://drive.google.com/file/d/1vpxQ2GesnYLwWSR3tcDrTbzXoMPhk3MQ/view?usp=drivesdk"
     }
   },
   "publicacao_drive": {
     "pasta_id": "16zZ2EWZ0e0hFdN_L5JZzZ5NkVYsbetD6",
-    "arquivo_id": "",
-    "url": "",
+    "arquivo_id": "1mPIDztBJU8Q4ezsY6jGflW4LgQNmirTC",
+    "url": "https://docs.google.com/presentation/d/1mPIDztBJU8Q4ezsY6jGflW4LgQNmirTC/edit?usp=drivesdk&ouid=106195478324173090755&rtpof=true&sd=true",
     "formato": "pptx",
-    "publicado_em": "",
-    "versao_git": ""
+    "publicado_em": "2026-12-21T13:25:53.649Z",
+    "versao_git": "bbc7959b3285d5c023578bc2a64a5435f4bb36bb",
+    "nome": "culto-kids-2026-12-21-o-nascimento-de-jesus-v2.pptx"
   },
   "artefato_local": {
     "estado": "presente",
@@ -32,6 +34,6 @@
     "tamanho_bytes": 16070640,
     "sha256": "f30021ff4d65d64ec318dbedcd52c7a3b4df82a72310647d14a0f5be24a1d84e"
   },
-  "estado": "rascunho",
-  "observacoes": "PPTX de 20 slides (versículo Isaías 9:6 e hino Harpa Cristã 545 no início) validado no QA. Ainda não publicado: a sessão não tinha o CLI gws nem um conector capaz de enviar o PPTX ao Drive."
+  "estado": "publicado",
+  "observacoes": "PPTX de 20 slides e ZIP de fontes enviados via gws à pasta Prontas para apresentar e conferidos por leitura de volta (nome, pasta, tamanho e SHA-256 iguais aos locais). Sem edição mobile pendente."
 }
